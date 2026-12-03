@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "name": "developer",
+  "version": "0.1.0",
+  "description": "A careful general-purpose software developer.",
+  "packs": [
+    {"name": "software-developer", "source": "packs/software-developer"},
+    {"name": "architecture-design", "source": "packs/architecture-design"},
+    {"name": "database-design", "source": "packs/database-design"},
+    {"name": "ruby", "source": "packs/ruby", "optional": true}
+  ]
+}
