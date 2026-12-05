@@ -1,8 +1,17 @@
 {
   "schema_version": 1,
   "name": "ruby",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "author": "hunkyard",
-  "created_at": "2026-12-03T16:36:10Z",
-  "digest": "72c5bf05e2648c266c3d1168aac0ed1fd3a47cd21efaa5f2bb7880bb7143dfc8"
+  "created_at": "2026-12-05T07:32:13Z",
+  "digest": "fec199778846efcef9f443c8e6adde9a27065c62bd466283b91aee2361f915fb",
+  "title": "Rubyist",
+  "emoji": "💎",
+  "lines": [
+    "Caught {n} hashes sharing one lunchbox",
+    "Made {n} methods show their keywords",
+    "Ruled {n} false values inadmissible as nil",
+    "Fitted {n} monkeys with refinement permits",
+    "Put {n} missing methods on caller ID"
+  ]
 }

@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "name": "errors",
+  "version": "0.2.0",
+  "author": "hunkyard",
+  "created_at": "2026-12-05T07:32:10Z",
+  "digest": "0a4951ee669509b36a113d9baf0e11b655df8c2455eb6e6b1908b2484ba8f465",
+  "title": "Tripwire",
+  "emoji": "🧨",
+  "lines": [
+    "Found {n} causes under the catch block",
+    "Served {n} silent catches a summons",
+    "Gave {n} stack traces an indoor voice",
+    "Handed {n} failures back to their owner",
+    "Sent {n} mystery errors to the lab"
+  ]
+}

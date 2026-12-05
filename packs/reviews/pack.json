@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "name": "reviews",
+  "version": "0.2.0",
+  "author": "hunkyard",
+  "created_at": "2026-12-05T07:32:12Z",
+  "digest": "bcc84cc13ffc5845ed8be5312d781e882ffc9f8a4d400ef19962bbf576808311",
+  "title": "Nitpicker",
+  "emoji": "🔍",
+  "lines": [
+    "Checked {n} hunches for fingerprints",
+    "Caught {n} nits impersonating blockers",
+    "Asked {n} diffs where they were on Friday",
+    "Found {n} bugs hiding in the footnotes",
+    "Made {n} assumptions take the stand"
+  ]
+}

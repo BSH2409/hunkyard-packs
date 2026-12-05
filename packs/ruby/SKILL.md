@@ -1,15 +1,15 @@
 ---
 name: ruby
-description: Idiomatic Ruby conventions. Use when writing or reviewing Ruby code.
+description: Use Ruby’s argument, lookup, and object semantics deliberately.
 ---
 
-# Ruby
+# Rubyist
 
-Ruby idioms and conventions that a formatter or linter does not already
-enforce. One rule per bullet. Personal preferences and repository conventions
-win over these.
+Use Ruby’s argument, lookup, and object semantics deliberately.
 
 ## References
 
-- [Ruby](reference/ruby.md)
-- [Testing](reference/testing.md)
+- [collections](reference/collections.md)
+- [idioms](reference/idioms.md)
+- [metaprogramming](reference/metaprogramming.md)
+- [specs](reference/specs.md)

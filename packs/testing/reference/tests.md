@@ -1,0 +1,12 @@
+---
+surface: testing
+tier: edit
+languages: all
+---
+
+- [cover-changed-behavior] When changing behavior, add or update an automated test for it in the same diff.
+- [prove-regression-test] When adding a regression test, confirm it fails for the reported behavior by running it against the unfixed code.
+- [cover-contract-edges] When testing a changed contract, cover empty inputs, supported limits, and failure paths that the contract defines.
+- [cover-existing-records] When a change still reads an older persisted format, exercise the changed reader with a fixture written in that format.
+- [test-duplicate-delivery] When repeat delivery can duplicate a nonrepeatable effect, deliver the same operation twice in a test and assert that the destination observed one effect.
+- [test-cross-component-contract] When changing an integration’s serialization or transport contract, exercise it through the real transport against a test endpoint.

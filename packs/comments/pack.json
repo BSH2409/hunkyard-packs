@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "name": "comments",
+  "version": "0.2.0",
+  "author": "hunkyard",
+  "created_at": "2026-12-05T07:32:09Z",
+  "digest": "c1b275bb730c44cdfddb42a8626e2b53c6da6f59803ebbd1d17e6e0a96513d86",
+  "title": "Quiet Code",
+  "emoji": "🤫",
+  "lines": [
+    "Gave {n} Captain Obviouses the day off",
+    "Moved {n} memoirs out of the hot path",
+    "Let {n} lines speak for themselves",
+    "Sent {n} zombie blocks back to Git",
+    "Issued {n} library cards to TODOs"
+  ]
+}

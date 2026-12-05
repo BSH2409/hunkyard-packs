@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "name": "craft",
+  "version": "0.2.0",
+  "title": "The Craftsman",
+  "description": "How code reads: layout, names, comments, review habits and error handling.",
+  "packs": [
+    {
+      "name": "tidy",
+      "source": "packs/tidy"
+    },
+    {
+      "name": "naming",
+      "source": "packs/naming"
+    },
+    {
+      "name": "comments",
+      "source": "packs/comments"
+    },
+    {
+      "name": "reviews",
+      "source": "packs/reviews"
+    },
+    {
+      "name": "errors",
+      "source": "packs/errors"
+    }
+  ]
+}

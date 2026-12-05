@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "name": "conduct",
+  "version": "0.2.0",
+  "author": "hunkyard",
+  "created_at": "2026-12-05T07:32:09Z",
+  "digest": "fcb07cf9f86f523cc80b2cf48395fed8944f710e1280c54de314addfcf986143",
+  "title": "Seatbelt",
+  "emoji": "🦺",
+  "lines": [
+    "Airbag deployed around {n} shell commands",
+    "Put {n} force pushes in booster seats",
+    "Wrote {n} tickets for phantom test runs",
+    "Made {n} red buttons ask for ID",
+    "Pulled {n} scope creeps out of the trunk"
+  ]
+}

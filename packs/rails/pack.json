@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "name": "rails",
+  "version": "0.2.0",
+  "author": "hunkyard",
+  "created_at": "2026-12-05T07:32:12Z",
+  "digest": "d0099cb07b1ecbe2867d930560b82185273e58b91eeb39a42deda2c380adbaa0",
+  "title": "Railway",
+  "emoji": "🛤️",
+  "lines": [
+    "Made {n} migrations mind the gap",
+    "Found {n} models riding without a preload",
+    "Held {n} jobs at the commit signal",
+    "Caught {n} params sneaking onto the train",
+    "Sent {n} mailer links out with a host"
+  ]
+}

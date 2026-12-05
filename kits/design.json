@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "name": "design",
+  "version": "0.2.0",
+  "title": "The Architect",
+  "description": "How systems hold together: boundaries, data, background work and failures.",
+  "packs": [
+    {
+      "name": "architecture",
+      "source": "packs/architecture"
+    },
+    {
+      "name": "database",
+      "source": "packs/database"
+    },
+    {
+      "name": "jobs",
+      "source": "packs/jobs"
+    },
+    {
+      "name": "errors",
+      "source": "packs/errors"
+    }
+  ]
+}

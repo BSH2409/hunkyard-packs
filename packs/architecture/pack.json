@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "name": "architecture",
+  "version": "0.2.0",
+  "author": "hunkyard",
+  "created_at": "2026-12-05T07:32:09Z",
+  "digest": "72a4a190cc531f1aa95a2c8ac40cb2f7b030e0bc93cf39bd113c6ddeeb4740a6",
+  "title": "Blueprint",
+  "emoji": "🏛️",
+  "lines": [
+    "Found {n} load-bearing TODOs",
+    "Kept {n} imports out of each other's yards",
+    "Denied {n} permits for a God object",
+    "Gave {n} workflows a forwarding address",
+    "Got {n} contracts past the marble inspector"
+  ]
+}

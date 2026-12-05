@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "name": "testing",
+  "version": "0.2.0",
+  "author": "hunkyard",
+  "created_at": "2026-12-05T07:32:14Z",
+  "digest": "5450e2149ddb642e9e82a8febb6d7f5ea3ef90ddba83d22f7a85b28c7db5aa38",
+  "title": "Lab Rat",
+  "emoji": "🧪",
+  "lines": [
+    "Caught {n} flaky tests forging timestamps",
+    "Made {n} fixtures pay their own rent",
+    "Put {n} clocks under house arrest",
+    "Caught {n} mocks playing both parts",
+    "Gave {n} edge cases their day in court"
+  ]
+}

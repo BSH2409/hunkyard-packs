@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "name": "safety",
+  "version": "0.2.0",
+  "title": "The Bouncer",
+  "description": "What keeps work safe: security, agent conduct and tests.",
+  "packs": [
+    {
+      "name": "security",
+      "source": "packs/security"
+    },
+    {
+      "name": "conduct",
+      "source": "packs/conduct"
+    },
+    {
+      "name": "testing",
+      "source": "packs/testing"
+    }
+  ]
+}

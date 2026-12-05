@@ -2,96 +2,150 @@
 
 Rule packs for [Hunkyard](https://github.com/BSH2409/hunkyard) preferences.
 A pack is a folder of short, checkable coding rules. Hunkyard imports the
-rules and gives the relevant ones to your coding agent for each task. Your own
-preferences and your repository's conventions always win over pack rules.
+rules and gives your coding agent the ones that matter for what it is doing:
+a few at session start, the rules for a file when the agent edits it, and
+the rules for a topic when your request is about it. Your own preferences
+and your repository's conventions always win over pack rules.
+
+These packs need a Hunkyard build with pack tiers, rule keys and kits
+(newer than 2.0.0).
 
 ## Packs
 
-| Pack | Layer | Surfaces | Rules |
+| Pack | Name | Rules | Loads |
 | --- | --- | --- | --- |
-| [software-developer](packs/software-developer) | generic | naming, testing, reviews, communication, security, performance | 46 |
-| [architecture-design](packs/architecture-design) | domain | architecture, services, api, jobs | 33 |
-| [database-design](packs/database-design) | domain | database, performance | 19 |
-| [ruby](packs/ruby) | language | ruby, testing | 18 |
+| `architecture` | 🏛️ Blueprint | 29 | prompt |
+| `comments` | 🤫 Quiet Code | 20 | edit, prompt |
+| `conduct` | 🦺 Seatbelt | 21 | core, edit, prompt |
+| `database` | 🗄️ Vault | 30 | prompt |
+| `errors` | 🧨 Tripwire | 18 | prompt |
+| `go` | 🐹 Gopher | 33 | edit |
+| `jobs` | 🌙 Night Shift | 24 | prompt |
+| `naming` | 🏷️ Namesmith | 22 | edit |
+| `rails` | 🛤️ Railway | 33 | edit |
+| `reviews` | 🔍 Nitpicker | 19 | core, prompt |
+| `ruby` | 💎 Rubyist | 21 | edit |
+| `security` | 🔒 Paranoid | 35 | core, prompt |
+| `testing` | 🧪 Lab Rat | 23 | edit |
+| `tidy` | 📐 OCD | 152 | edit |
 
-## Install
-
-Packs use rule keys, which need a Hunkyard build newer than 2.0.0.
-
-```bash
-git clone https://github.com/BSH2409/hunkyard-packs.git
-cd hunkyard-packs
-hunkyard preferences pack import packs/software-developer --dry-run --json
-hunkyard preferences pack import packs/software-developer --json
-hunkyard preferences pack list --json
-```
-
-Import each pack you want. To update, pull this repository and import the
-pack again: changed rules are updated in place, removed rules are removed.
-To uninstall:
-
-```bash
-hunkyard preferences pack remove shared-software-developer --json
-```
-
-Hunkyard reads the pack from the folder you import, so keep the clone.
+`tidy` covers layout only, with a language-neutral part and parts for Ruby,
+Go, Python and TypeScript/JavaScript; an edit loads only the parts for its
+language.
 
 ## Kits
 
-A kit lists the packs that make up one kind of developer.
-[`kits/developer.json`](kits/developer.json) names the packs of the general
-developer kit. Hunkyard does not read kit files yet; install the listed packs
-one by one.
+A kit installs the packs that make up one kind of developer.
+
+| Kit | Name | Packs |
+| --- | --- | --- |
+| `full` | The Perfectionist | every pack (Ruby, Rails and Go optional) |
+| `craft` | The Craftsman | tidy, naming, comments, reviews, errors |
+| `design` | The Architect | architecture, database, jobs, errors |
+| `safety` | The Bouncer | security, conduct, testing |
+
+## Install
+
+Preview a kit, then install it (optional packs with `--with`):
+
+```bash
+hunkyard preferences kit install \
+  https://github.com/BSH2409/hunkyard-packs.git \
+  --kit kits/craft.json --json
+hunkyard preferences kit install \
+  https://github.com/BSH2409/hunkyard-packs.git \
+  --kit kits/full.json --with ruby --with rails --yes --json
+```
+
+Or one pack:
+
+```bash
+hunkyard preferences pack install \
+  'https://github.com/BSH2409/hunkyard-packs.git//packs/tidy' --yes --json
+```
+
+Without `--yes`, Hunkyard shows every rule it would add and changes nothing.
+Installed packs are copied into your preference store and pinned to the
+commit installed.
+
+```bash
+hunkyard preferences pack update --json
+hunkyard preferences pack mute shared-tidy indent-with-tabs --json
+hunkyard preferences pack reach shared-rails --path ~/work --json
+hunkyard preferences pack remove shared-go --json
+```
+
+`update` previews the changes from this repository; add `--yes` to apply
+them. A muted rule stays muted across updates.
 
 ## Pack format
 
 ```
 packs/<name>/
   SKILL.md            what the pack is, and a "## References" list
-  pack.json           name, version and content digest
+  pack.json           name, version, digest, title, emoji, status lines
   reference/
-    <surface>.md      one rule per "- " bullet
+    <part>.md         a header saying when the rules load, then the rules
 ```
 
-- A reference file is named after the Hunkyard surface its rules belong to:
-  `api`, `architecture`, `communication`, `database`, `devops`, `frontend`,
-  `jobs`, `naming`, `performance`, `rails`, `reviews`, `ruby`, `security`,
-  `services`, `testing`, `wordpress`.
-- Only files linked under `## References` in `SKILL.md` are read.
-- A bullet is `- [key] Rule text.` The key is lowercase letters, digits and
-  hyphens, and unique within the pack. It identifies the rule across
-  versions: rewording a rule keeps its key, and a key is never reused for a
-  different rule.
-- Rule text is at most 240 characters.
+A reference file starts with a header:
+
+```
+---
+surface: formatting
+tier: edit
+languages: ruby
+paths: db/migrate/**
+---
+```
+
+- `tier`: `core` loads at session start (at most 3 rules per pack), `edit`
+  loads when a matching file is edited, `prompt` loads when a request is
+  about the surface.
+- `languages` and `paths` limit an `edit` file to the files they match.
+- Surfaces: `api`, `architecture`, `communication`, `conduct`, `database`,
+  `devops`, `errors`, `formatting`, `frontend`, `jobs`, `naming`,
+  `performance`, `rails`, `reviews`, `ruby`, `security`, `services`,
+  `testing`, `wordpress`.
+
+Each rule is one bullet with a stable key, optionally followed by an example:
+
+```
+- [word-arrays] When an array holds only plain words, write it as a `%w` literal.
+  prefer: %w[small large]
+  avoid: ['small', 'large']
+```
+
+The key identifies the rule across versions: rewording a rule keeps its key,
+and a key is never reused for a different rule.
 
 ## Writing rules
 
-- One rule is one directive an agent can follow and a reviewer can check.
-  "Write clean code" fails; "Use guard clauses to return early" passes.
-- A rule must change what an agent does. Leave out anything a formatter or
-  linter already enforces.
-- No explanations, history or "consider". If a rule needs a reason, put it in
-  a short clause.
-- Keep packs small: at most about 15 rules per surface. Hunkyard delivers
-  rules under a token budget, and a long pack crowds out its own best rules.
-- Generic packs name no language or framework. Language packs do not repeat
-  generic rules.
-- Bump `version` in every change to a pack: patch for rewording, minor for
-  added rules, major for removed or reversed rules.
+Rules follow Hunkyard's rule-writing convention:
+
+- One imperative sentence, one behaviour, condition first: "When …, …".
+- Say what to do; a prohibition names its replacement.
+- Checkable in a diff, a test run or the commands that were run.
+- No "always", "never", "must" or hedges; at most 240 characters.
+- An example only when the pattern is easier to show than to say.
+
+Keep a reference file to about 12 bullets with the most important first: the
+order is the priority when not everything fits. Leave out anything a capable
+agent never gets wrong.
 
 ## Checking a change
 
 `pack.json` holds a digest of the pack's content, so seal a pack after every
-edit and check that every bullet became a rule:
+edit:
 
 ```bash
 hunkyard preferences pack seal packs/ruby \
-  --name ruby --version 0.1.1 --author hunkyard --json
+  --name ruby --version 0.2.1 --author hunkyard --json
 ```
 
-`skipped_invalid` must be 0. A bullet is skipped when its surface is unknown,
-its key is already used in the pack, its text is too long, or it contains
-something Hunkyard's privacy filter rejects (paths, addresses, secrets).
+`skipped_invalid` must be 0 and `wording` empty. Bump the version with every
+change: patch for rewording, minor for added rules, major for removed or
+reversed rules.
 
 ## Licence
 

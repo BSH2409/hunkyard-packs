@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "name": "go",
+  "version": "0.2.0",
+  "author": "hunkyard",
+  "created_at": "2026-12-05T07:32:10Z",
+  "digest": "93f64d8f3818e02f7879113a87b1f1052838b713742f21bcd55ac1f288d86d38",
+  "title": "Gopher",
+  "emoji": "🐹",
+  "lines": [
+    "Found {n} gophers in a deadlock",
+    "Put {n} goroutines on a cancellation leash",
+    "Served {n} contexts with a deadline",
+    "Found {n} nils wearing error costumes",
+    "Issued {n} channels a closing time"
+  ]
+}

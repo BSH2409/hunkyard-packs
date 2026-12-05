@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "name": "database",
+  "version": "0.2.0",
+  "author": "hunkyard",
+  "created_at": "2026-12-05T07:32:10Z",
+  "digest": "8a5c2ccebee9d2e3152b0eb743837f651596705b86bc616db6361872f35aa8c9",
+  "title": "Vault",
+  "emoji": "🗄️",
+  "lines": [
+    "Gave {n} NULLs an alibi",
+    "Caught {n} joins without a getaway index",
+    "Put {n} locks on a short leash",
+    "Asked {n} replicas where the rows went",
+    "Made {n} cascades name their accomplices"
+  ]
+}

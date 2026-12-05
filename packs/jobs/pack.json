@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "name": "jobs",
+  "version": "0.2.0",
+  "author": "hunkyard",
+  "created_at": "2026-12-05T07:32:11Z",
+  "digest": "a1ddc907cfe4614dd1a9b3451c018b10ee91f8fe854d5f25502f42a22887cd0b",
+  "title": "Night Shift",
+  "emoji": "🌙",
+  "lines": [
+    "Gave {n} retries decaf and a curfew",
+    "Found {n} workers asleep at the queue",
+    "Paid {n} jobs in overtime and jitter",
+    "Put {n} duplicate jobs back to bed",
+    "Caught {n} cron jobs working double shifts"
+  ]
+}

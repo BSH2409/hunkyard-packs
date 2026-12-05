@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "name": "full",
+  "version": "0.2.0",
+  "title": "The Perfectionist",
+  "description": "Every pack: the whole careful developer. Language packs are optional.",
+  "packs": [
+    {
+      "name": "architecture",
+      "source": "packs/architecture"
+    },
+    {
+      "name": "comments",
+      "source": "packs/comments"
+    },
+    {
+      "name": "conduct",
+      "source": "packs/conduct"
+    },
+    {
+      "name": "database",
+      "source": "packs/database"
+    },
+    {
+      "name": "errors",
+      "source": "packs/errors"
+    },
+    {
+      "name": "go",
+      "source": "packs/go",
+      "optional": true
+    },
+    {
+      "name": "jobs",
+      "source": "packs/jobs"
+    },
+    {
+      "name": "naming",
+      "source": "packs/naming"
+    },
+    {
+      "name": "rails",
+      "source": "packs/rails",
+      "optional": true
+    },
+    {
+      "name": "reviews",
+      "source": "packs/reviews"
+    },
+    {
+      "name": "ruby",
+      "source": "packs/ruby",
+      "optional": true
+    },
+    {
+      "name": "security",
+      "source": "packs/security"
+    },
+    {
+      "name": "testing",
+      "source": "packs/testing"
+    },
+    {
+      "name": "tidy",
+      "source": "packs/tidy"
+    }
+  ]
+}
