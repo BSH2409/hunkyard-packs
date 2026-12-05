@@ -7,8 +7,8 @@ a few at session start, the rules for a file when the agent edits it, and
 the rules for a topic when your request is about it. Your own preferences
 and your repository's conventions always win over pack rules.
 
-These packs need a Hunkyard build with pack tiers, rule keys and kits
-(newer than 2.0.0).
+These packs need Hunkyard 2.0.0 or newer, which brought pack tiers, rule
+keys and kits. Update with `hunkyard update`, or from 1.x with the installer.
 
 ## Packs
 
