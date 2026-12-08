@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "name": "design",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "title": "The Architect",
   "description": "How systems hold together: boundaries, data, background work and failures.",
   "packs": [
@@ -20,6 +20,14 @@
     {
       "name": "errors",
       "source": "packs/errors"
+    },
+    {
+      "name": "planning",
+      "source": "packs/planning"
+    },
+    {
+      "name": "design-review",
+      "source": "packs/design-review"
     }
   ]
 }

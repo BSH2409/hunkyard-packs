@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "name": "delivery",
+  "version": "0.1.0",
+  "title": "Software Delivery",
+  "description": "Move work from issue intake through release, operation, and recovery.",
+  "packs": [
+    {
+      "name": "issue-management",
+      "source": "packs/issue-management"
+    },
+    {
+      "name": "teamwork",
+      "source": "packs/teamwork"
+    },
+    {
+      "name": "testing",
+      "source": "packs/testing"
+    },
+    {
+      "name": "delivery",
+      "source": "packs/delivery"
+    },
+    {
+      "name": "reliability",
+      "source": "packs/reliability"
+    },
+    {
+      "name": "investigation",
+      "source": "packs/investigation"
+    },
+    {
+      "name": "maintenance",
+      "source": "packs/maintenance"
+    }
+  ]
+}
