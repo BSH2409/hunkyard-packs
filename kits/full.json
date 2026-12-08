@@ -1,10 +1,14 @@
 {
   "schema_version": 1,
   "name": "full",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "title": "The Perfectionist",
   "description": "Every pack: the whole careful developer. Language packs are optional.",
   "packs": [
+    {
+      "name": "accessibility",
+      "source": "packs/accessibility"
+    },
     {
       "name": "architecture",
       "source": "packs/architecture"
@@ -22,6 +26,14 @@
       "source": "packs/database"
     },
     {
+      "name": "delivery",
+      "source": "packs/delivery"
+    },
+    {
+      "name": "design-review",
+      "source": "packs/design-review"
+    },
+    {
       "name": "errors",
       "source": "packs/errors"
     },
@@ -31,17 +43,37 @@
       "optional": true
     },
     {
+      "name": "investigation",
+      "source": "packs/investigation"
+    },
+    {
+      "name": "issue-management",
+      "source": "packs/issue-management"
+    },
+    {
       "name": "jobs",
       "source": "packs/jobs"
+    },
+    {
+      "name": "maintenance",
+      "source": "packs/maintenance"
     },
     {
       "name": "naming",
       "source": "packs/naming"
     },
     {
+      "name": "planning",
+      "source": "packs/planning"
+    },
+    {
       "name": "rails",
       "source": "packs/rails",
       "optional": true
+    },
+    {
+      "name": "reliability",
+      "source": "packs/reliability"
     },
     {
       "name": "reviews",
@@ -55,6 +87,10 @@
     {
       "name": "security",
       "source": "packs/security"
+    },
+    {
+      "name": "teamwork",
+      "source": "packs/teamwork"
     },
     {
       "name": "testing",
