@@ -35,6 +35,7 @@ keys and kits. Update with `hunkyard update`, or from 1.x with the installer.
 | `reliability` | 🛟 Reliability | 12 | prompt |
 | `reviews` | 🔍 Nitpicker | 25 | core, prompt |
 | `ruby` | 💎 Rubyist | 25 | edit |
+| `rust` | 🦀 Borrow Checker | 14 | edit |
 | `scaling` | 📈 Headroom | 20 | prompt |
 | `security` | 🔒 Paranoid | 39 | core, prompt |
 | `teamwork` | 🤝 Teamwork | 12 | prompt |

@@ -95,12 +95,17 @@
       "optional": true
     },
     {
-      "name": "security",
-      "source": "packs/security"
+      "name": "rust",
+      "source": "packs/rust",
+      "optional": true
     },
     {
       "name": "scaling",
       "source": "packs/scaling"
+    },
+    {
+      "name": "security",
+      "source": "packs/security"
     },
     {
       "name": "teamwork",
