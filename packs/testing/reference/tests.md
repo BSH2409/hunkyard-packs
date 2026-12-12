@@ -10,3 +10,4 @@ languages: all
 - [cover-existing-records] When a change still reads an older persisted format, exercise the changed reader with a fixture written in that format.
 - [test-duplicate-delivery] When repeat delivery can duplicate a nonrepeatable effect, deliver the same operation twice in a test and assert that the destination observed one effect.
 - [test-cross-component-contract] When changing an integration’s serialization or transport contract, exercise it through the real transport against a test endpoint.
+- [record-missing-test-seam] When no test seam reproduces the call pattern that triggered a bug, record the missing seam instead of adding a regression test at a shallower seam.

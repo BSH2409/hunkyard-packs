@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "name": "testing",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "author": "hunkyard",
   "created_at": "2026-12-08T07:56:00Z",
-  "digest": "399ce6f82ff2ad94dad95c351655abb3cf8257e9a69f91bfbd42c01474ee4bd9",
+  "digest": "df0f00063cc6227306b8c066f1525378f123c867a2102232e2b35b056b20332d",
   "title": "Lab Rat",
   "emoji": "🧪",
   "lines": [

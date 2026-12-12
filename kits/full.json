@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "name": "full",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "title": "The Perfectionist",
   "description": "Every pack: the whole careful developer. Language packs are optional.",
   "packs": [
@@ -87,6 +87,10 @@
     {
       "name": "security",
       "source": "packs/security"
+    },
+    {
+      "name": "scaling",
+      "source": "packs/scaling"
     },
     {
       "name": "teamwork",

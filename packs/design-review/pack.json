@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "name": "design-review",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "author": "hunkyard",
   "created_at": "2026-12-08T07:54:46Z",
-  "digest": "87c3e6f9c51026bfb293109f8c50e43e9f85f5c760fce3eb16c0abab3d6b32c8",
+  "digest": "33bb92cd46c3cf976ec99d4aaed0b97ae3aceb40fe084332d76d093b7501e8df",
   "title": "Design Review",
   "emoji": "📐"
 }

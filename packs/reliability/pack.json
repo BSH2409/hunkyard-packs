@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "name": "reliability",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "author": "hunkyard",
   "created_at": "2026-12-08T07:54:46Z",
-  "digest": "ee826d786eab669d2486533e8520baef863cd594e9c97e02ac34d13e01cb6d32",
+  "digest": "49aab67b3b8d935b9d99344e63b34003b632eb68b5094f82b2b14a1913edd727",
   "title": "Reliability",
   "emoji": "🛟"
 }

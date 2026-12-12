@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "name": "scaling",
+  "version": "0.1.0",
+  "author": "hunkyard",
+  "created_at": "2026-12-12T00:00:00Z",
+  "digest": "ee9de2f6a4bbe4c8148d9c74c1fd3dfdc0ed1e57a5e46749bc63221640e32d85",
+  "title": "Headroom",
+  "emoji": "📈",
+  "lines": [
+    "Gave {n} caches an expiry date",
+    "Put {n} queues on a diet",
+    "Talked {n} retries into backing off",
+    "Kept {n} sessions off the local disk",
+    "Found room for {n} more at peak"
+  ]
+}

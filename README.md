@@ -15,27 +15,28 @@ keys and kits. Update with `hunkyard update`, or from 1.x with the installer.
 | Pack | Name | Rules | Loads |
 | --- | --- | --- | --- |
 | `accessibility` | ♿ Accessibility | 11 | prompt |
-| `architecture` | 🏛️ Blueprint | 29 | prompt |
+| `architecture` | 🏛️ Blueprint | 33 | prompt |
 | `comments` | 🤫 Quiet Code | 20 | edit, prompt |
 | `conduct` | 🦺 Seatbelt | 21 | core, edit, prompt |
-| `database` | 🗄️ Vault | 30 | prompt |
+| `database` | 🗄️ Vault | 33 | prompt |
 | `delivery` | 🚚 Delivery | 12 | prompt |
-| `design-review` | 📐 Design Review | 10 | prompt |
+| `design-review` | 📐 Design Review | 11 | prompt |
 | `errors` | 🧨 Tripwire | 18 | prompt |
 | `go` | 🐹 Gopher | 33 | edit |
-| `investigation` | 🔎 Sherlock | 18 | prompt |
+| `investigation` | 🔎 Sherlock | 22 | prompt |
 | `issue-management` | 📋 Issue Management | 9 | prompt |
 | `jobs` | 🌙 Night Shift | 24 | prompt |
-| `maintenance` | 🧰 Maintenance | 9 | prompt |
+| `maintenance` | 🧰 Maintenance | 10 | prompt |
 | `naming` | 🏷️ Namesmith | 22 | edit |
 | `planning` | 🧭 Planning | 12 | prompt |
 | `rails` | 🛤️ Railway | 33 | edit |
-| `reliability` | 🛟 Reliability | 9 | prompt |
-| `reviews` | 🔍 Nitpicker | 24 | core, prompt |
+| `reliability` | 🛟 Reliability | 12 | prompt |
+| `reviews` | 🔍 Nitpicker | 25 | core, prompt |
 | `ruby` | 💎 Rubyist | 21 | edit |
+| `scaling` | 📈 Headroom | 20 | prompt |
 | `security` | 🔒 Paranoid | 35 | core, prompt |
 | `teamwork` | 🤝 Teamwork | 12 | prompt |
-| `testing` | 🧪 Lab Rat | 25 | edit, prompt |
+| `testing` | 🧪 Lab Rat | 27 | edit, prompt |
 | `tidy` | 📐 OCD | 152 | edit |
 
 `tidy` covers layout only, with a language-neutral part and parts for Ruby,
@@ -51,7 +52,7 @@ A kit installs the packs that make up one kind of developer.
 | --- | --- | --- |
 | `full` | The Perfectionist | every pack (Ruby, Rails and Go optional) |
 | `craft` | The Craftsman | tidy, naming, comments, reviews, errors |
-| `design` | The Architect | architecture, database, jobs, errors, planning, design-review |
+| `design` | The Architect | architecture, database, jobs, scaling, errors, planning, design-review |
 | `delivery` | Software Delivery | issue-management, teamwork, testing, delivery, reliability, investigation, maintenance |
 | `safety` | The Bouncer | security, conduct, testing |
 
