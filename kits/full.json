@@ -10,6 +10,11 @@
       "source": "packs/accessibility"
     },
     {
+      "name": "angular",
+      "source": "packs/angular",
+      "optional": true
+    },
+    {
       "name": "architecture",
       "source": "packs/architecture"
     },
