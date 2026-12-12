@@ -10,7 +10,7 @@ paths: *.ts, **/*.ts
   avoid: constructor(private http: HttpClient) {}
 - [provide-values-through-tokens] Provide non-class dependencies such as URLs and settings through an `InjectionToken`.
   prefer: private apiUrl = inject(API_URL);
-  avoid: private apiUrl = 'https://api.example.com';
+  avoid: a hard-coded API base URL string in the service
 - [tie-subscriptions-to-destroy] Tie manual subscriptions to the owner's lifetime with `takeUntilDestroyed`.
 - [choose-flattening-operator] Flatten request streams with `switchMap` when a new value cancels the previous request, `exhaustMap` for submissions, and `mergeMap` for independent parallel requests.
   prefer: search$.pipe(switchMap((term) => this.api.search(term)))
