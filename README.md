@@ -31,6 +31,7 @@ keys and kits. Update with `hunkyard update`, or from 1.x with the installer.
 | `planning` | 🧭 Planning | 12 | prompt |
 | `python` | 🐍 Pythonista | 22 | edit |
 | `rails` | 🛤️ Railway | 35 | edit |
+| `react` | ⚛️ Reconciler | 27 | edit |
 | `reliability` | 🛟 Reliability | 12 | prompt |
 | `reviews` | 🔍 Nitpicker | 25 | core, prompt |
 | `ruby` | 💎 Rubyist | 25 | edit |
@@ -52,7 +53,7 @@ A kit installs the packs that make up one kind of developer.
 
 | Kit | Name | Packs |
 | --- | --- | --- |
-| `full` | The Perfectionist | every pack (Ruby, Rails, Go, Python and TypeScript optional) |
+| `full` | The Perfectionist | every pack (language and framework packs optional) |
 | `craft` | The Craftsman | tidy, naming, comments, reviews, errors |
 | `design` | The Architect | architecture, database, jobs, scaling, errors, planning, design-review |
 | `delivery` | Software Delivery | issue-management, teamwork, testing, delivery, reliability, investigation, maintenance |

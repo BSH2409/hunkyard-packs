@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "name": "react",
+  "version": "0.1.0",
+  "author": "hunkyard",
+  "created_at": "2026-12-12T00:00:00Z",
+  "digest": "63216b5a497a16e64863d839171faf3e2333a2b988aa20074801813f78f021a7",
+  "title": "Reconciler",
+  "emoji": "⚛️",
+  "lines": [
+    "Cleaned up after {n} effects",
+    "Gave {n} list rows a real key",
+    "Talked {n} effects out of storing derived state",
+    "Kept {n} secrets on the server side",
+    "Found {n} buttons by their role"
+  ]
+}

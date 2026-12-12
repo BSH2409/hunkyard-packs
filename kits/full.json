@@ -77,6 +77,11 @@
       "optional": true
     },
     {
+      "name": "react",
+      "source": "packs/react",
+      "optional": true
+    },
+    {
       "name": "reliability",
       "source": "packs/reliability"
     },
