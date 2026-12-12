@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "name": "dart",
+  "version": "0.1.0",
+  "author": "hunkyard",
+  "created_at": "2026-12-12T00:00:00Z",
+  "digest": "e76d958619c74fd11586d02390bbadcb492c99ad42d81c58e9fe77bd07572346",
+  "title": "Hot Reload",
+  "emoji": "🎯",
+  "lines": [
+    "Checked {n} contexts were still mounted",
+    "Swapped {n} bangs for null checks",
+    "Awaited {n} stray futures",
+    "Unexported {n} activities",
+    "Regenerated {n} files instead of editing them"
+  ]
+}

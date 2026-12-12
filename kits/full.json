@@ -37,6 +37,11 @@
       "optional": true
     },
     {
+      "name": "dart",
+      "source": "packs/dart",
+      "optional": true
+    },
+    {
       "name": "database",
       "source": "packs/database"
     },

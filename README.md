@@ -21,6 +21,7 @@ keys and kits. Update with `hunkyard update`, or from 1.x with the installer.
 | `conduct` | 🦺 Seatbelt | 21 | core, edit, prompt |
 | `cpp` | ➕ RAII | 9 | edit |
 | `csharp` | #️⃣ Sharp Edges | 9 | edit |
+| `dart` | 🎯 Hot Reload | 18 | edit |
 | `database` | 🗄️ Vault | 34 | prompt |
 | `delivery` | 🚚 Delivery | 12 | prompt |
 | `design-review` | 📐 Design Review | 11 | prompt |
