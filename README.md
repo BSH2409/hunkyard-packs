@@ -38,6 +38,7 @@ keys and kits. Update with `hunkyard update`, or from 1.x with the installer.
 | `python` | 🐍 Pythonista | 22 | edit |
 | `rails` | 🛤️ Railway | 35 | edit |
 | `react` | ⚛️ Reconciler | 27 | edit |
+| `react-native` | 📱 Native Bridge | 19 | edit |
 | `reliability` | 🛟 Reliability | 12 | prompt |
 | `reviews` | 🔍 Nitpicker | 25 | core, prompt |
 | `ruby` | 💎 Rubyist | 25 | edit |

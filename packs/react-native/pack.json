@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "name": "react-native",
+  "version": "0.1.0",
+  "author": "hunkyard",
+  "created_at": "2026-12-12T00:00:00Z",
+  "digest": "c5d7063a62567fc36238c219c391e30462a52c903cb63694f46382ffdc782e35",
+  "title": "Native Bridge",
+  "emoji": "📱",
+  "lines": [
+    "Virtualized {n} lists out of ScrollViews",
+    "Labeled {n} icon buttons",
+    "Moved {n} tokens into secure storage",
+    "Kept {n} native changes off OTA",
+    "Grew {n} hit areas to thumb size"
+  ]
+}

@@ -112,6 +112,11 @@
       "optional": true
     },
     {
+      "name": "react-native",
+      "source": "packs/react-native",
+      "optional": true
+    },
+    {
       "name": "reliability",
       "source": "packs/reliability"
     },

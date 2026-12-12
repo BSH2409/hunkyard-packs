@@ -1,0 +1,14 @@
+---
+surface: frontend
+tier: edit
+languages: typescript, javascript
+paths: *.tsx, **/*.tsx, *.jsx, **/*.jsx
+---
+
+- [label-icon-touchables] Give each icon-only touchable an `accessibilityRole` and an `accessibilityLabel`.
+  prefer: <Pressable accessibilityRole="button" accessibilityLabel="Close" onPress={close}>
+  avoid: <Pressable onPress={close}><CloseIcon /></Pressable>
+- [expose-control-state] Communicate disabled, selected, checked, and expanded states through `accessibilityState`.
+- [size-touch-targets] Make touch targets at least 44 by 44 points, using `hitSlop` to enlarge small controls.
+- [allow-font-scaling] Let text containers grow with the user's font scale instead of fixing heights that clip scaled text.
+- [gate-motion-on-reduce-motion] Skip non-essential animation when the system reports that reduce motion is enabled.
