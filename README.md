@@ -48,6 +48,7 @@ keys and kits. Update with `hunkyard update`, or from 1.x with the installer.
 | `testing` | 🧪 Lab Rat | 28 | edit, prompt |
 | `tidy` | 📐 OCD | 152 | edit |
 | `typescript` | 🔷 Strict Mode | 16 | edit |
+| `vue` | 💚 Reactive | 30 | edit |
 | `web` | 🌐 First Paint | 12 | edit |
 
 `tidy` covers layout only, with a language-neutral part and parts for Ruby,

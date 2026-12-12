@@ -155,6 +155,11 @@
       "optional": true
     },
     {
+      "name": "vue",
+      "source": "packs/vue",
+      "optional": true
+    },
+    {
       "name": "web",
       "source": "packs/web",
       "optional": true

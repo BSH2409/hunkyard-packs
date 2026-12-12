@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "name": "vue",
+  "version": "0.1.0",
+  "author": "hunkyard",
+  "created_at": "2026-12-12T00:00:00Z",
+  "digest": "e733c425675dca8537510a2ef37fc715188021984e752969e8e0b5182ca00895",
+  "title": "Reactive",
+  "emoji": "💚",
+  "lines": [
+    "Kept {n} destructures reactive",
+    "Keyed {n} v-for lists by identity",
+    "Sanitized {n} v-html bindings",
+    "Moved {n} module refs into useState",
+    "Kept {n} secrets off the public config"
+  ]
+}
