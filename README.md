@@ -38,6 +38,7 @@ keys and kits. Update with `hunkyard update`, or from 1.x with the installer.
 | `teamwork` | 🤝 Teamwork | 12 | prompt |
 | `testing` | 🧪 Lab Rat | 28 | edit, prompt |
 | `tidy` | 📐 OCD | 152 | edit |
+| `typescript` | 🔷 Strict Mode | 16 | edit |
 
 `tidy` covers layout only, with a language-neutral part and parts for Ruby,
 Go, Python and TypeScript/JavaScript; an edit loads only the parts for its
@@ -50,7 +51,7 @@ A kit installs the packs that make up one kind of developer.
 
 | Kit | Name | Packs |
 | --- | --- | --- |
-| `full` | The Perfectionist | every pack (Ruby, Rails and Go optional) |
+| `full` | The Perfectionist | every pack (Ruby, Rails, Go and TypeScript optional) |
 | `craft` | The Craftsman | tidy, naming, comments, reviews, errors |
 | `design` | The Architect | architecture, database, jobs, scaling, errors, planning, design-review |
 | `delivery` | Software Delivery | issue-management, teamwork, testing, delivery, reliability, investigation, maintenance |

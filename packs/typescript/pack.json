@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "name": "typescript",
+  "version": "0.1.0",
+  "author": "hunkyard",
+  "created_at": "2026-12-12T00:00:00Z",
+  "digest": "a616892a5985e067cd67a3ffd92a56d78ea89904b36fee34f5f3b18540afd078",
+  "title": "Strict Mode",
+  "emoji": "🔷",
+  "lines": [
+    "Narrowed {n} unknowns before touching them",
+    "Caught {n} promises floating downstream",
+    "Took the exclamation mark off {n} users",
+    "Made {n} switches account for every case",
+    "Sent {n} anys back to the shelter"
+  ]
+}

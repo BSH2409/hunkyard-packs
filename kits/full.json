@@ -103,6 +103,11 @@
     {
       "name": "tidy",
       "source": "packs/tidy"
+    },
+    {
+      "name": "typescript",
+      "source": "packs/typescript",
+      "optional": true
     }
   ]
 }
