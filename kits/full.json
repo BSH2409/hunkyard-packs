@@ -118,6 +118,11 @@
       "name": "typescript",
       "source": "packs/typescript",
       "optional": true
+    },
+    {
+      "name": "web",
+      "source": "packs/web",
+      "optional": true
     }
   ]
 }

@@ -14,7 +14,7 @@ keys and kits. Update with `hunkyard update`, or from 1.x with the installer.
 
 | Pack | Name | Rules | Loads |
 | --- | --- | --- | --- |
-| `accessibility` | ♿ Accessibility | 11 | prompt |
+| `accessibility` | ♿ Accessibility | 13 | prompt |
 | `architecture` | 🏛️ Blueprint | 33 | prompt |
 | `comments` | 🤫 Quiet Code | 20 | edit, prompt |
 | `conduct` | 🦺 Seatbelt | 21 | core, edit, prompt |
@@ -36,11 +36,12 @@ keys and kits. Update with `hunkyard update`, or from 1.x with the installer.
 | `reviews` | 🔍 Nitpicker | 25 | core, prompt |
 | `ruby` | 💎 Rubyist | 25 | edit |
 | `scaling` | 📈 Headroom | 20 | prompt |
-| `security` | 🔒 Paranoid | 36 | core, prompt |
+| `security` | 🔒 Paranoid | 39 | core, prompt |
 | `teamwork` | 🤝 Teamwork | 12 | prompt |
 | `testing` | 🧪 Lab Rat | 28 | edit, prompt |
 | `tidy` | 📐 OCD | 152 | edit |
 | `typescript` | 🔷 Strict Mode | 16 | edit |
+| `web` | 🌐 First Paint | 12 | edit |
 
 `tidy` covers layout only, with a language-neutral part and parts for Ruby,
 Go, Python and TypeScript/JavaScript; an edit loads only the parts for its
