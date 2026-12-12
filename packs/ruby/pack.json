@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "name": "ruby",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "author": "hunkyard",
   "created_at": "2026-12-05T07:32:13Z",
-  "digest": "fec199778846efcef9f443c8e6adde9a27065c62bd466283b91aee2361f915fb",
+  "digest": "3a974d0e458dbf7cc098b1ae7b1271bf0b9f9f965f19c7c07c3c9fa64213f241",
   "title": "Rubyist",
   "emoji": "💎",
   "lines": [

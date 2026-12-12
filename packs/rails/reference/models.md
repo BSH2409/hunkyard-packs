@@ -34,3 +34,6 @@ paths: app/models/*.rb, app/models/**/*.rb, app/queries/*.rb, app/queries/**/*.r
   prefer: before_destroy :ensure_deletable, prepend: true
   avoid: before_destroy :ensure_deletable
 - [use-active-model-form] When a non-persisted object needs Rails form naming and validations, include `ActiveModel::Model`.
+- [bind-active-record-values] Pass dynamic values to Active Record SQL fragments as bind parameters instead of interpolating them.
+  prefer: where("name = ?", name)
+  avoid: where("name = '#{name}'")

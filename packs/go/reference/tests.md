@@ -17,3 +17,4 @@ paths: *_test.go, **/*_test.go
 - [isolated-test-dir] When a Go test needs a writable scratch directory, use `t.TempDir()` for test-scoped cleanup.
   prefer: path := filepath.Join(t.TempDir(), "cache")
   avoid: path := filepath.Join(os.TempDir(), "cache")
+- [run-tests-with-race] When a package starts goroutines or shares memory across them, run its tests with `-race` in CI.

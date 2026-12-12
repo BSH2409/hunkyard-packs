@@ -17,3 +17,6 @@ languages: go
 - [narrow-channel-direction] When a function only receives from or only sends to a channel, declare the matching channel direction in its parameter type.
   prefer: func consume(events <-chan Event)
   avoid: func consume(events chan Event)
+- [defer-context-cancel] When deriving a context with a timeout, deadline, or cancel function, defer the cancel function in the same scope.
+  prefer: ctx, cancel := context.WithTimeout(ctx, 5*time.Second); defer cancel()
+  avoid: ctx, _ := context.WithTimeout(ctx, 5*time.Second)

@@ -16,3 +16,8 @@ languages: ruby
 - [expose-read-only-attribute] When an attribute is public for reading but writable only internally, declare `attr_reader` for it.
   prefer: attr_reader :status
   avoid: attr_accessor :status
+- [remove-ruby-debug-calls] Remove `debugger`, `binding.irb`, `binding.pry`, `puts`, and `pp` calls from application code before committing.
+- [match-frozen-string-literal] When the project's Ruby files declare `# frozen_string_literal: true`, add the comment to each new Ruby file.
+- [scope-rubocop-disables] When disabling a RuboCop cop inline, disable only that cop around the affected lines and state the reason.
+  prefer: # rubocop:disable Metrics/MethodLength -- generated mapping table
+  avoid: # rubocop:disable all

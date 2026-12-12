@@ -22,7 +22,7 @@ keys and kits. Update with `hunkyard update`, or from 1.x with the installer.
 | `delivery` | 🚚 Delivery | 12 | prompt |
 | `design-review` | 📐 Design Review | 11 | prompt |
 | `errors` | 🧨 Tripwire | 18 | prompt |
-| `go` | 🐹 Gopher | 33 | edit |
+| `go` | 🐹 Gopher | 37 | edit |
 | `investigation` | 🔎 Sherlock | 23 | prompt |
 | `issue-management` | 📋 Issue Management | 9 | prompt |
 | `jobs` | 🌙 Night Shift | 24 | prompt |
@@ -30,10 +30,10 @@ keys and kits. Update with `hunkyard update`, or from 1.x with the installer.
 | `naming` | 🏷️ Namesmith | 23 | edit |
 | `planning` | 🧭 Planning | 12 | prompt |
 | `python` | 🐍 Pythonista | 22 | edit |
-| `rails` | 🛤️ Railway | 33 | edit |
+| `rails` | 🛤️ Railway | 35 | edit |
 | `reliability` | 🛟 Reliability | 12 | prompt |
 | `reviews` | 🔍 Nitpicker | 25 | core, prompt |
-| `ruby` | 💎 Rubyist | 21 | edit |
+| `ruby` | 💎 Rubyist | 25 | edit |
 | `scaling` | 📈 Headroom | 20 | prompt |
 | `security` | 🔒 Paranoid | 36 | core, prompt |
 | `teamwork` | 🤝 Teamwork | 12 | prompt |
