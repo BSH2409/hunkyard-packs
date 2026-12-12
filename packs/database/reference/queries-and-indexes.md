@@ -17,3 +17,6 @@ languages: all
   avoid: INDEX (issued_at, account_id) for WHERE account_id = ? ORDER BY issued_at
 - [check-index-overlap] Before adding an index, check whether an existing index already supports the target query or constraint.
 - [size-connection-pools] When configuring database pools, keep the sum across maximum replica counts and worker processes within the connection budget left after reserving operational headroom.
+- [allowlist-dynamic-query-terms] When building a query from client-supplied sort fields or filter operators, map each one through an allowlist to a known column or operator.
+  prefer: orderBy(SORTABLE_COLUMNS.fetch(params.sort))
+  avoid: orderBy(params.sort)

@@ -18,7 +18,9 @@ keys and kits. Update with `hunkyard update`, or from 1.x with the installer.
 | `architecture` | 🏛️ Blueprint | 33 | prompt |
 | `comments` | 🤫 Quiet Code | 20 | edit, prompt |
 | `conduct` | 🦺 Seatbelt | 21 | core, edit, prompt |
-| `database` | 🗄️ Vault | 33 | prompt |
+| `cpp` | ➕ RAII | 9 | edit |
+| `csharp` | #️⃣ Sharp Edges | 9 | edit |
+| `database` | 🗄️ Vault | 34 | prompt |
 | `delivery` | 🚚 Delivery | 12 | prompt |
 | `design-review` | 📐 Design Review | 11 | prompt |
 | `errors` | 🧨 Tripwire | 18 | prompt |

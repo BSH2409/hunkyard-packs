@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "name": "cpp",
+  "version": "0.1.0",
+  "author": "hunkyard",
+  "created_at": "2026-12-12T00:00:00Z",
+  "digest": "9f1c640de53cc999aa3212b6084c08ce95d22cb9fcb63e320d826964a82d1c03",
+  "title": "RAII",
+  "emoji": "➕",
+  "lines": [
+    "Handed {n} raw news to make_unique",
+    "Got {n} classes down to the rule of zero",
+    "Initialized {n} variables at birth",
+    "Retired {n} sprintf calls",
+    "Caught {n} bugs with a sanitizer"
+  ]
+}

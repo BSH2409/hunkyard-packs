@@ -22,6 +22,16 @@
       "source": "packs/conduct"
     },
     {
+      "name": "cpp",
+      "source": "packs/cpp",
+      "optional": true
+    },
+    {
+      "name": "csharp",
+      "source": "packs/csharp",
+      "optional": true
+    },
+    {
       "name": "database",
       "source": "packs/database"
     },
