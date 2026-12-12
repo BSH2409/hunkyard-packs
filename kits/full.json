@@ -51,8 +51,18 @@
       "source": "packs/issue-management"
     },
     {
+      "name": "java",
+      "source": "packs/java",
+      "optional": true
+    },
+    {
       "name": "jobs",
       "source": "packs/jobs"
+    },
+    {
+      "name": "kotlin",
+      "source": "packs/kotlin",
+      "optional": true
     },
     {
       "name": "maintenance",

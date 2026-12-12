@@ -25,7 +25,9 @@ keys and kits. Update with `hunkyard update`, or from 1.x with the installer.
 | `go` | 🐹 Gopher | 37 | edit |
 | `investigation` | 🔎 Sherlock | 23 | prompt |
 | `issue-management` | 📋 Issue Management | 9 | prompt |
+| `java` | ☕ Bytecode | 11 | edit |
 | `jobs` | 🌙 Night Shift | 24 | prompt |
+| `kotlin` | 🟪 Null Safe | 15 | edit |
 | `maintenance` | 🧰 Maintenance | 10 | prompt |
 | `naming` | 🏷️ Namesmith | 23 | edit |
 | `planning` | 🧭 Planning | 12 | prompt |

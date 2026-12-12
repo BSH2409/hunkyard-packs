@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "name": "java",
+  "version": "0.1.0",
+  "author": "hunkyard",
+  "created_at": "2026-12-12T00:00:00Z",
+  "digest": "fc8d0bf112e40cbcc5ec12427c3830d1ace7a12386fbad64eb7d89715dea2bc1",
+  "title": "Bytecode",
+  "emoji": "☕",
+  "lines": [
+    "Finalized {n} fields that never changed",
+    "Got {n} Optionals out of parameters",
+    "Copied {n} collections at the door",
+    "Moved {n} injections into constructors",
+    "Sealed {n} hierarchies shut"
+  ]
+}
