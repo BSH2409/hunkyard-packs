@@ -17,6 +17,7 @@ keys and kits. Update with `hunkyard update`, or from 1.x with the installer.
 | `accessibility` | ♿ Accessibility | 13 | prompt |
 | `angular` | 🅰️ Change Detector | 18 | edit |
 | `architecture` | 🏛️ Blueprint | 33 | prompt |
+| `arkts` | 🌸 Harmony | 8 | edit |
 | `comments` | 🤫 Quiet Code | 20 | edit, prompt |
 | `conduct` | 🦺 Seatbelt | 21 | core, edit, prompt |
 | `cpp` | ➕ RAII | 9 | edit |

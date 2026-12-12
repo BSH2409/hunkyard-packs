@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "name": "arkts",
+  "version": "0.1.0",
+  "author": "hunkyard",
+  "created_at": "2026-12-12T00:00:00Z",
+  "digest": "9b2c043c322707c9b5362e5936977ab51cafc7d78d57d8189002fa905228d116",
+  "title": "Harmony",
+  "emoji": "🌸",
+  "lines": [
+    "Moved {n} components to V2 state",
+    "Lazy-loaded {n} long lists",
+    "Took logic out of {n} build methods",
+    "Explained {n} permissions to the user",
+    "Kept {n} credentials in the keystore"
+  ]
+}

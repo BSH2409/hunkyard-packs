@@ -19,6 +19,11 @@
       "source": "packs/architecture"
     },
     {
+      "name": "arkts",
+      "source": "packs/arkts",
+      "optional": true
+    },
+    {
       "name": "comments",
       "source": "packs/comments"
     },
