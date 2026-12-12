@@ -34,3 +34,6 @@ languages: all
 - [name-range-endpoints] When naming a range endpoint whose inclusion is ambiguous, identify it as inclusive or exclusive.
   prefer: endExclusive
   avoid: end
+- [name-policy-literals] When a numeric literal sets a threshold, delay, or limit whose meaning the surrounding code does not state, replace it with a named constant.
+  prefer: sleep(RETRY_DELAY_SECONDS)
+  avoid: sleep(37)

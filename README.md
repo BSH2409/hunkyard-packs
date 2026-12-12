@@ -23,11 +23,11 @@ keys and kits. Update with `hunkyard update`, or from 1.x with the installer.
 | `design-review` | 📐 Design Review | 11 | prompt |
 | `errors` | 🧨 Tripwire | 18 | prompt |
 | `go` | 🐹 Gopher | 33 | edit |
-| `investigation` | 🔎 Sherlock | 22 | prompt |
+| `investigation` | 🔎 Sherlock | 23 | prompt |
 | `issue-management` | 📋 Issue Management | 9 | prompt |
 | `jobs` | 🌙 Night Shift | 24 | prompt |
 | `maintenance` | 🧰 Maintenance | 10 | prompt |
-| `naming` | 🏷️ Namesmith | 22 | edit |
+| `naming` | 🏷️ Namesmith | 23 | edit |
 | `planning` | 🧭 Planning | 12 | prompt |
 | `rails` | 🛤️ Railway | 33 | edit |
 | `reliability` | 🛟 Reliability | 12 | prompt |
@@ -36,7 +36,7 @@ keys and kits. Update with `hunkyard update`, or from 1.x with the installer.
 | `scaling` | 📈 Headroom | 20 | prompt |
 | `security` | 🔒 Paranoid | 35 | core, prompt |
 | `teamwork` | 🤝 Teamwork | 12 | prompt |
-| `testing` | 🧪 Lab Rat | 27 | edit, prompt |
+| `testing` | 🧪 Lab Rat | 28 | edit, prompt |
 | `tidy` | 📐 OCD | 152 | edit |
 
 `tidy` covers layout only, with a language-neutral part and parts for Ruby,

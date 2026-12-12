@@ -15,3 +15,4 @@ languages: all
   prefer: log("[DEBUG-a4f2] cart total", total)
   avoid: log("cart total", total)
 - [record-confirmed-cause] When committing a bug fix, state the confirmed cause in the commit or pull request description.
+- [fix-at-shared-source] When a defect originates in a shared function, fix it there instead of adding guards at the callers that exposed it.
