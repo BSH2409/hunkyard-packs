@@ -29,12 +29,13 @@ keys and kits. Update with `hunkyard update`, or from 1.x with the installer.
 | `maintenance` | 🧰 Maintenance | 10 | prompt |
 | `naming` | 🏷️ Namesmith | 23 | edit |
 | `planning` | 🧭 Planning | 12 | prompt |
+| `python` | 🐍 Pythonista | 22 | edit |
 | `rails` | 🛤️ Railway | 33 | edit |
 | `reliability` | 🛟 Reliability | 12 | prompt |
 | `reviews` | 🔍 Nitpicker | 25 | core, prompt |
 | `ruby` | 💎 Rubyist | 21 | edit |
 | `scaling` | 📈 Headroom | 20 | prompt |
-| `security` | 🔒 Paranoid | 35 | core, prompt |
+| `security` | 🔒 Paranoid | 36 | core, prompt |
 | `teamwork` | 🤝 Teamwork | 12 | prompt |
 | `testing` | 🧪 Lab Rat | 28 | edit, prompt |
 | `tidy` | 📐 OCD | 152 | edit |
@@ -51,7 +52,7 @@ A kit installs the packs that make up one kind of developer.
 
 | Kit | Name | Packs |
 | --- | --- | --- |
-| `full` | The Perfectionist | every pack (Ruby, Rails, Go and TypeScript optional) |
+| `full` | The Perfectionist | every pack (Ruby, Rails, Go, Python and TypeScript optional) |
 | `craft` | The Craftsman | tidy, naming, comments, reviews, errors |
 | `design` | The Architect | architecture, database, jobs, scaling, errors, planning, design-review |
 | `delivery` | Software Delivery | issue-management, teamwork, testing, delivery, reliability, investigation, maintenance |

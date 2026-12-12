@@ -27,3 +27,6 @@ languages: all
   prefer: sharedLimiter.allow(accountKey)
   avoid: instanceLimiter.allow(accountKey)
 - [revoke-session-on-logout] On logout, invalidate the authenticated session at the server-side verification boundary.
+- [verify-jwt-claims] When accepting a JWT, verify its signature with the expected algorithm and check its expiry, issuer, and audience before trusting its claims.
+  prefer: decode(token, key, algorithms=["RS256"], audience=API_AUDIENCE, issuer=ISSUER)
+  avoid: decode(token, options={"verify_signature": False})

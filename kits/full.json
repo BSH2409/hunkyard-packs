@@ -67,6 +67,11 @@
       "source": "packs/planning"
     },
     {
+      "name": "python",
+      "source": "packs/python",
+      "optional": true
+    },
+    {
       "name": "rails",
       "source": "packs/rails",
       "optional": true

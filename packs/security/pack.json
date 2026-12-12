@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "name": "security",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "author": "hunkyard",
   "created_at": "2026-12-05T07:32:14Z",
-  "digest": "d6ea1ba7776008d35c86a5f662d2d13eec18cb79daff12dbb5f8dbe199981a32",
+  "digest": "4174ccd514fbc5f89e2015b06cdc0182cf11d79b951db80ef1211be100a38ff7",
   "title": "Paranoid",
   "emoji": "🔒",
   "lines": [
