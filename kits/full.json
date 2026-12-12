@@ -73,6 +73,11 @@
       "source": "packs/naming"
     },
     {
+      "name": "php",
+      "source": "packs/php",
+      "optional": true
+    },
+    {
       "name": "planning",
       "source": "packs/planning"
     },
@@ -116,6 +121,11 @@
     {
       "name": "security",
       "source": "packs/security"
+    },
+    {
+      "name": "swift",
+      "source": "packs/swift",
+      "optional": true
     },
     {
       "name": "teamwork",

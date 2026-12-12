@@ -30,6 +30,7 @@ keys and kits. Update with `hunkyard update`, or from 1.x with the installer.
 | `kotlin` | 🟪 Null Safe | 15 | edit |
 | `maintenance` | 🧰 Maintenance | 10 | prompt |
 | `naming` | 🏷️ Namesmith | 23 | edit |
+| `php` | 🐘 Elephant | 9 | edit |
 | `planning` | 🧭 Planning | 12 | prompt |
 | `python` | 🐍 Pythonista | 22 | edit |
 | `rails` | 🛤️ Railway | 35 | edit |
@@ -40,6 +41,7 @@ keys and kits. Update with `hunkyard update`, or from 1.x with the installer.
 | `rust` | 🦀 Borrow Checker | 14 | edit |
 | `scaling` | 📈 Headroom | 20 | prompt |
 | `security` | 🔒 Paranoid | 39 | core, prompt |
+| `swift` | 🐦 Swiftly | 10 | edit |
 | `teamwork` | 🤝 Teamwork | 12 | prompt |
 | `testing` | 🧪 Lab Rat | 28 | edit, prompt |
 | `tidy` | 📐 OCD | 152 | edit |
