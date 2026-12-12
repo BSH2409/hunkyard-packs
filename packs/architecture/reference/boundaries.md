@@ -15,4 +15,4 @@ languages: all
 - [group-by-bounded-context] Place code that expresses one bounded context's business concepts under that context's namespace.
   prefer: Billing.Invoice
   avoid: Utils.Invoice
-- [justify-seam-with-variants] Introduce an interface or port only where at least two implementations, such as a production adapter and a test adapter, vary across it.
+- [justify-port-with-two-implementations] Introduce an interface or port only where at least two implementations, such as a production adapter and a test adapter, vary across it.
