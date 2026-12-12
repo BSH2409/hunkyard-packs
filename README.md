@@ -26,6 +26,7 @@ keys and kits. Update with `hunkyard update`, or from 1.x with the installer.
 | `delivery` | 🚚 Delivery | 12 | prompt |
 | `design-review` | 📐 Design Review | 11 | prompt |
 | `errors` | 🧨 Tripwire | 18 | prompt |
+| `fsharp` | 🟦 Pipeline | 9 | edit |
 | `go` | 🐹 Gopher | 37 | edit |
 | `investigation` | 🔎 Sherlock | 23 | prompt |
 | `issue-management` | 📋 Issue Management | 9 | prompt |
@@ -34,6 +35,7 @@ keys and kits. Update with `hunkyard update`, or from 1.x with the installer.
 | `kotlin` | 🟪 Null Safe | 15 | edit |
 | `maintenance` | 🧰 Maintenance | 10 | prompt |
 | `naming` | 🏷️ Namesmith | 23 | edit |
+| `perl` | 🐪 Camel | 8 | edit |
 | `php` | 🐘 Elephant | 9 | edit |
 | `planning` | 🧭 Planning | 12 | prompt |
 | `python` | 🐍 Pythonista | 22 | edit |

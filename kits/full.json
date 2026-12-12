@@ -58,6 +58,11 @@
       "source": "packs/errors"
     },
     {
+      "name": "fsharp",
+      "source": "packs/fsharp",
+      "optional": true
+    },
+    {
       "name": "go",
       "source": "packs/go",
       "optional": true
@@ -91,6 +96,11 @@
     {
       "name": "naming",
       "source": "packs/naming"
+    },
+    {
+      "name": "perl",
+      "source": "packs/perl",
+      "optional": true
     },
     {
       "name": "php",
