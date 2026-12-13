@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a security vulnerability privately
+    url: https://github.com/BSH2409/hunkyard-packs/security/advisories/new
+    about: Send a private report to the maintainers.
+  - name: Report a problem with the Hunkyard tool
+    url: https://github.com/BSH2409/hunkyard/issues/new/choose
+    about: Installing, loading or matching packs is handled by Hunkyard itself.
