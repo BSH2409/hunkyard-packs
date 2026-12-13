@@ -1,8 +1,6 @@
 ---
 surface: security
-tier: edit
-languages: all
-paths: AndroidManifest.xml, **/AndroidManifest.xml, Info.plist, **/Info.plist
+tier: prompt
 ---
 
 - [unexport-internal-components] Set `android:exported="false"` on activities, services, and receivers that other apps do not need to start.

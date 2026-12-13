@@ -1,7 +1,7 @@
 ---
 surface: testing
 tier: edit
-languages: dart
+languages: all
 paths: *_test.dart, **/*_test.dart
 ---
 

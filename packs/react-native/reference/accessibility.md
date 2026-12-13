@@ -2,7 +2,7 @@
 surface: frontend
 tier: edit
 languages: typescript, javascript
-paths: *.tsx, **/*.tsx, *.jsx, **/*.jsx
+paths: *.ios.tsx, **/*.ios.tsx, *.ios.jsx, **/*.ios.jsx, *.android.tsx, **/*.android.tsx, *.android.jsx, **/*.android.jsx, *.native.tsx, **/*.native.tsx, *.native.jsx, **/*.native.jsx
 ---
 
 - [label-icon-touchables] Give each icon-only touchable an `accessibilityRole` and an `accessibilityLabel`.

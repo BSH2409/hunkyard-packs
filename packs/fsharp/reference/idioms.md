@@ -1,7 +1,8 @@
 ---
 surface: architecture
 tier: edit
-languages: fsharp
+languages: all
+paths: *.fs, **/*.fs, *.fsi, **/*.fsi, *.fsx, **/*.fsx
 ---
 
 - [model-domain-with-unions] Model domain alternatives as discriminated unions instead of class hierarchies.

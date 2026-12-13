@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "name": "dart",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": "hunkyard",
-  "created_at": "2026-12-12T00:00:00Z",
-  "digest": "e76d958619c74fd11586d02390bbadcb492c99ad42d81c58e9fe77bd07572346",
+  "created_at": "2026-12-13T20:08:27Z",
+  "digest": "616e2ff87b793486f14e8caf31f87114c9210df6f9deb9b2b52225ba40aff89d",
   "title": "Hot Reload",
   "emoji": "🎯",
   "lines": [

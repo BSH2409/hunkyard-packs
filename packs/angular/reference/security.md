@@ -1,8 +1,6 @@
 ---
 surface: security
-tier: edit
-languages: typescript
-paths: *.ts, **/*.ts, *.component.html, **/*.component.html
+tier: prompt
 ---
 
 - [contain-sanitizer-bypass] Call `bypassSecurityTrust` methods only on values from trusted sources, with the reason stated beside the call.

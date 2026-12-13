@@ -1,7 +1,8 @@
 ---
 surface: architecture
 tier: edit
-languages: dart
+languages: all
+paths: *.dart, **/*.dart
 ---
 
 - [handle-null-without-bang] Handle a nullable value with `?.`, `??`, a null check, or a pattern instead of `!` unless null there is a programming error.

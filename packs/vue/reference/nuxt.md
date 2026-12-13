@@ -1,8 +1,6 @@
 ---
 surface: frontend
-tier: edit
-languages: typescript, javascript
-paths: nuxt.config.ts, app/**, server/**, pages/**, components/**, composables/**, layouts/**, middleware/**, plugins/**
+tier: prompt
 ---
 
 - [fetch-first-paint-with-use-fetch] In a Nuxt app, load data rendered on first paint with `useFetch` or `useAsyncData`, and use `$fetch` for event-driven requests.

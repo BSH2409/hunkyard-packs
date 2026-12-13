@@ -144,9 +144,12 @@ paths: db/migrate/**
 ```
 
 - `tier`: `core` loads at session start (at most 3 rules per pack), `edit`
-  loads when a matching file is edited, `prompt` loads when a request is
-  about the surface.
-- `languages` and `paths` limit an `edit` file to the files they match.
+  loads when a matching file is edited, and `prompt` is available through
+  `pack show` in pull mode or matched to the request in push mode.
+- An `edit` topic with both `languages` and `paths` requires both to
+  match. Use `languages: all` with specific globs for extensions Hunkyard
+  does not recognize. Use `prompt` for framework topics whose filenames
+  are shared across stacks.
 - Surfaces: `api`, `architecture`, `communication`, `conduct`, `database`,
   `devops`, `errors`, `formatting`, `frontend`, `jobs`, `naming`,
   `performance`, `rails`, `reviews`, `ruby`, `security`, `services`,

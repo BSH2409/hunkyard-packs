@@ -1,7 +1,6 @@
 ---
 surface: security
-tier: edit
-languages: kotlin
+tier: prompt
 ---
 
 - [store-tokens-encrypted] Store auth tokens on Android in encrypted storage instead of plain `SharedPreferences`.

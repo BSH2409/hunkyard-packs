@@ -1,8 +1,6 @@
 ---
 surface: testing
-tier: edit
-languages: typescript
-paths: *.spec.ts, **/*.spec.ts
+tier: prompt
 ---
 
 - [verify-http-expectations] When a test uses `HttpTestingController`, call `verify()` after each test so unexpected requests fail it.

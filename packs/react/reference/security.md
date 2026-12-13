@@ -1,7 +1,6 @@
 ---
 surface: security
-tier: edit
-languages: typescript, javascript
+tier: prompt
 ---
 
 - [sanitize-dangerous-html] Pass `dangerouslySetInnerHTML` only trusted markup or content sanitized with a tag allowlist at the same call site.

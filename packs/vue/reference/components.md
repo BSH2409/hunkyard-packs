@@ -1,7 +1,7 @@
 ---
 surface: frontend
 tier: edit
-languages: typescript, javascript
+languages: all
 paths: *.vue, **/*.vue
 ---
 

@@ -1,7 +1,6 @@
 ---
 surface: security
-tier: edit
-languages: typescript, javascript
+tier: prompt
 ---
 
 - [store-tokens-in-secure-store] In a React Native app, store auth tokens in `expo-secure-store` or the platform keychain instead of `AsyncStorage`.

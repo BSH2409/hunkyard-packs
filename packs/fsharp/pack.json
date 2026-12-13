@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "name": "fsharp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": "hunkyard",
-  "created_at": "2026-12-12T00:00:00Z",
-  "digest": "6235c2bbee8ecacd0f4265797f83497467d308fa2b9c907a62e1305e36ebc762",
+  "created_at": "2026-12-13T20:08:27Z",
+  "digest": "04e518e4597f69f1b3748fce1c5587124ebe57fe4d3bf56490ea9281d2283e78",
   "title": "Pipeline",
   "emoji": "🟦",
   "lines": [

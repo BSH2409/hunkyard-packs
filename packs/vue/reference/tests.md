@@ -1,8 +1,6 @@
 ---
 surface: testing
-tier: edit
-languages: typescript, javascript
-paths: *.spec.ts, **/*.spec.ts, *.test.ts, **/*.test.ts
+tier: prompt
 ---
 
 - [await-vue-trigger] Await `trigger` and `setValue` calls in Vue Test Utils tests.

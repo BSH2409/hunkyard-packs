@@ -1,7 +1,7 @@
 ---
 surface: security
 tier: edit
-languages: typescript, javascript
+languages: all
 paths: *.vue, **/*.vue
 ---
 

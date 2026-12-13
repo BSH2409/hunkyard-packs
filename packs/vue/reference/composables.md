@@ -1,8 +1,6 @@
 ---
 surface: frontend
-tier: edit
-languages: typescript, javascript
-paths: *.vue, **/*.vue, **/composables/*.ts, **/composables/**/*.ts, **/stores/*.ts, **/stores/**/*.ts
+tier: prompt
 ---
 
 - [call-composables-in-setup] Call composables that use lifecycle hooks or `inject` synchronously in `setup`, before any `await` or condition.

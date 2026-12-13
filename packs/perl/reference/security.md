@@ -1,7 +1,8 @@
 ---
 surface: security
 tier: edit
-languages: perl
+languages: all
+paths: *.pl, **/*.pl, *.pm, **/*.pm
 ---
 
 - [run-commands-in-list-form] Run external commands with list-form `system` or `IPC::Run3` instead of a single shell string or interpolated backticks.

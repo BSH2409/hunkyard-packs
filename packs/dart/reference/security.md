@@ -1,7 +1,8 @@
 ---
 surface: security
 tier: edit
-languages: dart
+languages: all
+paths: *.dart, **/*.dart
 ---
 
 - [store-secrets-in-secure-storage] Store tokens, credentials, and personal data in `flutter_secure_storage` instead of `SharedPreferences` or plain files.

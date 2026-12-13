@@ -1,7 +1,8 @@
 ---
 surface: architecture
 tier: edit
-languages: perl
+languages: all
+paths: *.pl, **/*.pl, *.pm, **/*.pm
 ---
 
 - [declare-modern-perl] Start new Perl files with `use v5.36` or later to enable strict mode, warnings, and signatures.
