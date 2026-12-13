@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "name": "rust",
+  "version": "0.1.0",
+  "author": "hunkyard",
+  "created_at": "2026-12-12T00:00:00Z",
+  "digest": "6f4bf549614e3856d11b15a2b706964b16104a7898c5e83d2765e818c36aecfe",
+  "title": "Borrow Checker",
+  "emoji": "🦀",
+  "lines": [
+    "Borrowed {n} strings instead of taking them",
+    "Talked {n} unwraps into a question mark",
+    "Wrote {n} SAFETY notes before going unsafe",
+    "Gave {n} IDs their own types",
+    "Skipped {n} clones the borrow checker never asked for"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "name": "python",
+  "version": "0.1.0",
+  "author": "hunkyard",
+  "created_at": "2026-12-12T00:00:00Z",
+  "digest": "c984d43bfb8f817f59d7d93c2c94359adb6b446f9101e839b5834df4d085d784",
+  "title": "Pythonista",
+  "emoji": "🐍",
+  "lines": [
+    "Closed {n} files with a with",
+    "Evicted {n} lists from default arguments",
+    "Chained {n} exceptions to their causes",
+    "Froze {n} value objects in place",
+    "Kept {n} event loops unblocked"
+  ]
+}

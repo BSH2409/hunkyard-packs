@@ -13,3 +13,4 @@ Catch behavior changes with focused, deterministic tests.
 - [doubles](reference/doubles.md)
 - [isolation](reference/isolation.md)
 - [tests](reference/tests.md)
+- [test-strategy](reference/test-strategy.md)

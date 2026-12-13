@@ -14,24 +14,53 @@ keys and kits. Update with `hunkyard update`, or from 1.x with the installer.
 
 | Pack | Name | Rules | Loads |
 | --- | --- | --- | --- |
-| `architecture` | 🏛️ Blueprint | 29 | prompt |
+| `accessibility` | ♿ Accessibility | 13 | prompt |
+| `angular` | 🅰️ Change Detector | 18 | edit |
+| `architecture` | 🏛️ Blueprint | 33 | prompt |
+| `arkts` | 🌸 Harmony | 8 | edit |
 | `comments` | 🤫 Quiet Code | 20 | edit, prompt |
 | `conduct` | 🦺 Seatbelt | 21 | core, edit, prompt |
-| `database` | 🗄️ Vault | 30 | prompt |
+| `cpp` | ➕ RAII | 9 | edit |
+| `csharp` | #️⃣ Sharp Edges | 9 | edit |
+| `dart` | 🎯 Hot Reload | 18 | edit |
+| `database` | 🗄️ Vault | 34 | prompt |
+| `delivery` | 🚚 Delivery | 12 | prompt |
+| `design-review` | 📐 Design Review | 11 | prompt |
 | `errors` | 🧨 Tripwire | 18 | prompt |
-| `go` | 🐹 Gopher | 33 | edit |
+| `fsharp` | 🟦 Pipeline | 9 | edit |
+| `go` | 🐹 Gopher | 37 | edit |
+| `investigation` | 🔎 Sherlock | 23 | prompt |
+| `issue-management` | 📋 Issue Management | 9 | prompt |
+| `java` | ☕ Bytecode | 11 | edit |
 | `jobs` | 🌙 Night Shift | 24 | prompt |
-| `naming` | 🏷️ Namesmith | 22 | edit |
-| `rails` | 🛤️ Railway | 33 | edit |
-| `reviews` | 🔍 Nitpicker | 19 | core, prompt |
-| `ruby` | 💎 Rubyist | 21 | edit |
-| `security` | 🔒 Paranoid | 35 | core, prompt |
-| `testing` | 🧪 Lab Rat | 23 | edit |
+| `kotlin` | 🟪 Null Safe | 15 | edit |
+| `maintenance` | 🧰 Maintenance | 10 | prompt |
+| `naming` | 🏷️ Namesmith | 23 | edit |
+| `perl` | 🐪 Camel | 8 | edit |
+| `php` | 🐘 Elephant | 9 | edit |
+| `planning` | 🧭 Planning | 12 | prompt |
+| `python` | 🐍 Pythonista | 22 | edit |
+| `rails` | 🛤️ Railway | 35 | edit |
+| `react` | ⚛️ Reconciler | 27 | edit |
+| `react-native` | 📱 Native Bridge | 19 | edit |
+| `reliability` | 🛟 Reliability | 12 | prompt |
+| `reviews` | 🔍 Nitpicker | 25 | core, prompt |
+| `ruby` | 💎 Rubyist | 25 | edit |
+| `rust` | 🦀 Borrow Checker | 14 | edit |
+| `scaling` | 📈 Headroom | 20 | prompt |
+| `security` | 🔒 Paranoid | 39 | core, prompt |
+| `swift` | 🐦 Swiftly | 10 | edit |
+| `teamwork` | 🤝 Teamwork | 12 | prompt |
+| `testing` | 🧪 Lab Rat | 28 | edit, prompt |
 | `tidy` | 📐 OCD | 152 | edit |
+| `typescript` | 🔷 Strict Mode | 16 | edit |
+| `vue` | 💚 Reactive | 30 | edit |
+| `web` | 🌐 First Paint | 12 | edit |
 
 `tidy` covers layout only, with a language-neutral part and parts for Ruby,
 Go, Python and TypeScript/JavaScript; an edit loads only the parts for its
-language.
+language. See the [engineering coverage map](docs/engineering-coverage.md)
+for pack choices and the practitioner sources behind the rules.
 
 ## Kits
 
@@ -39,9 +68,10 @@ A kit installs the packs that make up one kind of developer.
 
 | Kit | Name | Packs |
 | --- | --- | --- |
-| `full` | The Perfectionist | every pack (Ruby, Rails and Go optional) |
+| `full` | The Perfectionist | every pack (language and framework packs optional) |
 | `craft` | The Craftsman | tidy, naming, comments, reviews, errors |
-| `design` | The Architect | architecture, database, jobs, errors |
+| `design` | The Architect | architecture, database, jobs, scaling, errors, planning, design-review |
+| `delivery` | Software Delivery | issue-management, teamwork, testing, delivery, reliability, investigation, maintenance |
 | `safety` | The Bouncer | security, conduct, testing |
 
 ## Install
@@ -76,7 +106,21 @@ hunkyard preferences pack remove shared-go --json
 ```
 
 `update` previews the changes from this repository; add `--yes` to apply
-them. A muted rule stays muted across updates.
+them. A muted rule stays muted across updates. To add packs that joined an
+installed kit, rerun that kit's install command with the optional packs you want.
+
+By default, the session index lists prompt-tier topics. Read the topic for
+the task at hand:
+
+```bash
+hunkyard preferences pack show planning --topic requirements
+hunkyard preferences pack show issue-management --topic triage
+hunkyard preferences pack show reliability --topic incident-response
+```
+
+The optional push mode uses Hunkyard's existing surface matcher. Use
+`pack show` for specific workflow topics when the prompt does not activate
+their surface.
 
 ## Pack format
 
@@ -100,9 +144,12 @@ paths: db/migrate/**
 ```
 
 - `tier`: `core` loads at session start (at most 3 rules per pack), `edit`
-  loads when a matching file is edited, `prompt` loads when a request is
-  about the surface.
-- `languages` and `paths` limit an `edit` file to the files they match.
+  loads when a matching file is edited, and `prompt` is available through
+  `pack show` in pull mode or matched to the request in push mode.
+- An `edit` topic with both `languages` and `paths` requires both to
+  match. Use `languages: all` with specific globs for extensions Hunkyard
+  does not recognize. Use `prompt` for framework topics whose filenames
+  are shared across stacks.
 - Surfaces: `api`, `architecture`, `communication`, `conduct`, `database`,
   `devops`, `errors`, `formatting`, `frontend`, `jobs`, `naming`,
   `performance`, `rails`, `reviews`, `ruby`, `security`, `services`,

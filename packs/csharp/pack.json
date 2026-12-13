@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "name": "csharp",
+  "version": "0.1.0",
+  "author": "hunkyard",
+  "created_at": "2026-12-12T00:00:00Z",
+  "digest": "6b79f5760890cee9da9746db5136e7260a681bbdb42b3fcbc58fa59219173856",
+  "title": "Sharp Edges",
+  "emoji": "#️⃣",
+  "lines": [
+    "Awaited {n} calls instead of blocking",
+    "Passed {n} cancellation tokens along",
+    "Freed {n} scoped services from singletons",
+    "Bound {n} options classes",
+    "Turned on nullable for {n} projects"
+  ]
+}

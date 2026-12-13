@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "name": "kotlin",
+  "version": "0.1.1",
+  "author": "hunkyard",
+  "created_at": "2026-12-13T20:08:27Z",
+  "digest": "a5780a1f9ddde43cce1f0b4b1ee3c06baa5ca0cc9764b4ff1709b57d9135beb1",
+  "title": "Null Safe",
+  "emoji": "🟪",
+  "lines": [
+    "Retired {n} double bangs",
+    "Rethrew {n} cancellations",
+    "Kept {n} coroutines out of GlobalScope",
+    "Copied {n} states instead of mutating",
+    "Locked {n} tokens in encrypted storage"
+  ]
+}

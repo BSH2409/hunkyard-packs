@@ -10,6 +10,7 @@ Put authorization, input handling, secrets, and logging controls at the boundari
 ## References
 
 - [access](reference/access.md)
+- [browser-hardening](reference/browser-hardening.md)
 - [core](reference/core.md)
 - [data-and-deployment](reference/data-and-deployment.md)
 - [trust-boundaries](reference/trust-boundaries.md)

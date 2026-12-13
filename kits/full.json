@@ -1,13 +1,27 @@
 {
   "schema_version": 1,
   "name": "full",
-  "version": "0.2.0",
+  "version": "0.4.0",
   "title": "The Perfectionist",
   "description": "Every pack: the whole careful developer. Language packs are optional.",
   "packs": [
     {
+      "name": "accessibility",
+      "source": "packs/accessibility"
+    },
+    {
+      "name": "angular",
+      "source": "packs/angular",
+      "optional": true
+    },
+    {
       "name": "architecture",
       "source": "packs/architecture"
+    },
+    {
+      "name": "arkts",
+      "source": "packs/arkts",
+      "optional": true
     },
     {
       "name": "comments",
@@ -18,12 +32,40 @@
       "source": "packs/conduct"
     },
     {
+      "name": "cpp",
+      "source": "packs/cpp",
+      "optional": true
+    },
+    {
+      "name": "csharp",
+      "source": "packs/csharp",
+      "optional": true
+    },
+    {
+      "name": "dart",
+      "source": "packs/dart",
+      "optional": true
+    },
+    {
       "name": "database",
       "source": "packs/database"
     },
     {
+      "name": "delivery",
+      "source": "packs/delivery"
+    },
+    {
+      "name": "design-review",
+      "source": "packs/design-review"
+    },
+    {
       "name": "errors",
       "source": "packs/errors"
+    },
+    {
+      "name": "fsharp",
+      "source": "packs/fsharp",
+      "optional": true
     },
     {
       "name": "go",
@@ -31,17 +73,72 @@
       "optional": true
     },
     {
+      "name": "investigation",
+      "source": "packs/investigation"
+    },
+    {
+      "name": "issue-management",
+      "source": "packs/issue-management"
+    },
+    {
+      "name": "java",
+      "source": "packs/java",
+      "optional": true
+    },
+    {
       "name": "jobs",
       "source": "packs/jobs"
+    },
+    {
+      "name": "kotlin",
+      "source": "packs/kotlin",
+      "optional": true
+    },
+    {
+      "name": "maintenance",
+      "source": "packs/maintenance"
     },
     {
       "name": "naming",
       "source": "packs/naming"
     },
     {
+      "name": "perl",
+      "source": "packs/perl",
+      "optional": true
+    },
+    {
+      "name": "php",
+      "source": "packs/php",
+      "optional": true
+    },
+    {
+      "name": "planning",
+      "source": "packs/planning"
+    },
+    {
+      "name": "python",
+      "source": "packs/python",
+      "optional": true
+    },
+    {
       "name": "rails",
       "source": "packs/rails",
       "optional": true
+    },
+    {
+      "name": "react",
+      "source": "packs/react",
+      "optional": true
+    },
+    {
+      "name": "react-native",
+      "source": "packs/react-native",
+      "optional": true
+    },
+    {
+      "name": "reliability",
+      "source": "packs/reliability"
     },
     {
       "name": "reviews",
@@ -53,8 +150,26 @@
       "optional": true
     },
     {
+      "name": "rust",
+      "source": "packs/rust",
+      "optional": true
+    },
+    {
+      "name": "scaling",
+      "source": "packs/scaling"
+    },
+    {
       "name": "security",
       "source": "packs/security"
+    },
+    {
+      "name": "swift",
+      "source": "packs/swift",
+      "optional": true
+    },
+    {
+      "name": "teamwork",
+      "source": "packs/teamwork"
     },
     {
       "name": "testing",
@@ -63,6 +178,21 @@
     {
       "name": "tidy",
       "source": "packs/tidy"
+    },
+    {
+      "name": "typescript",
+      "source": "packs/typescript",
+      "optional": true
+    },
+    {
+      "name": "vue",
+      "source": "packs/vue",
+      "optional": true
+    },
+    {
+      "name": "web",
+      "source": "packs/web",
+      "optional": true
     }
   ]
 }

@@ -28,3 +28,9 @@ languages: go
   prefer: Items: []Item{}
   avoid: Items: nil
 - [explicit-effectful-initialization] When package initialization needs I/O or can fail, expose an explicit setup function instead of doing that work in `init`.
+- [narrow-consumer-interfaces] Declare a consumer interface with only the methods that consumer calls.
+  prefer: type invoiceSaver interface { Save(ctx context.Context, invoice Invoice) error }
+  avoid: accept the twelve-method InvoiceRepository to call Save
+- [group-optional-settings] When a constructor has several optional settings, accept them as functional options or an options struct instead of a growing positional parameter list.
+  prefer: NewServer(WithPort(9090), WithLogger(logger))
+  avoid: NewServer(9090, "", nil, false)

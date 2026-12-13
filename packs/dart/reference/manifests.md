@@ -1,0 +1,8 @@
+---
+surface: security
+tier: prompt
+---
+
+- [unexport-internal-components] Set `android:exported="false"` on activities, services, and receivers that other apps do not need to start.
+- [declare-needed-permissions-only] Declare only the permissions and usage descriptions that a shipped feature uses.
+- [disallow-arbitrary-loads] Keep `NSAllowsArbitraryLoads` off and cleartext traffic disabled, with exceptions limited to named hosts.

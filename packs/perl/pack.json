@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "name": "perl",
+  "version": "0.1.1",
+  "author": "hunkyard",
+  "created_at": "2026-12-13T20:08:46Z",
+  "digest": "445d48fec263ce4e7187c1ebe632c45b45f493f018f11a1743c3627c36973ed8",
+  "title": "Camel",
+  "emoji": "🐪",
+  "lines": [
+    "Signed {n} subroutines",
+    "Opened {n} files with three arguments",
+    "Split {n} shell strings into lists",
+    "Untainted {n} inputs with tight patterns",
+    "Upgraded {n} files to modern Perl"
+  ]
+}

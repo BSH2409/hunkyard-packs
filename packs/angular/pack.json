@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "name": "angular",
+  "version": "0.1.1",
+  "author": "hunkyard",
+  "created_at": "2026-12-13T20:09:55Z",
+  "digest": "f2c408a279c8d3b6bef3a0664502ed7ae132a38fb38221f8019162d4e55b45cd",
+  "title": "Change Detector",
+  "emoji": "🅰️",
+  "lines": [
+    "Put {n} components on OnPush",
+    "Tracked {n} loops by identity",
+    "Took {n} signal writes out of effects",
+    "Unsubscribed {n} streams on destroy",
+    "Switched {n} searches to switchMap"
+  ]
+}

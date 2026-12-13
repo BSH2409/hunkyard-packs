@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "name": "swift",
+  "version": "0.1.0",
+  "author": "hunkyard",
+  "created_at": "2026-12-12T00:00:00Z",
+  "digest": "0fcc19b78b9dca39ad6c4d5531176388e8df94a8d6f53aeb795e1d5702eca632",
+  "title": "Swiftly",
+  "emoji": "🐦",
+  "lines": [
+    "Unwrapped {n} optionals without a bang",
+    "Moved {n} shared states into actors",
+    "Kept {n} tokens in the Keychain",
+    "Structured {n} tasks under their parents",
+    "Swapped {n} classes for structs"
+  ]
+}

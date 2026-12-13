@@ -22,3 +22,6 @@ languages: all
 - [specialize-new-use-case] When a new use case needs different behavior from a shared production operation, give the new behavior a separate entry point.
   prefer: issueCourtesyRefund(order)
   avoid: refundOrder(order, courtesyOnly: true)
+- [operation-specific-client] When wrapping an external API, expose one method per remote operation instead of a generic request method.
+  prefer: billing.createInvoice(params)
+  avoid: billing.request("POST", "/invoices", params)

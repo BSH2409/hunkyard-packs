@@ -14,3 +14,4 @@ paths: spec/*_spec.rb, spec/**/*_spec.rb, spec/factories/*.rb, spec/factories/**
 - [evaluate-factory-time-per-instance] When a FactoryBot attribute depends on the current time, declare it in a block so each instance evaluates it.
   prefer: received_at { Time.current }
   avoid: received_at { FACTORY_LOAD_TIME }
+- [match-area-test-framework] When adding tests to an area, use the test framework already used there instead of mixing Minitest and RSpec.
