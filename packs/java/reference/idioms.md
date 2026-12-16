@@ -4,7 +4,7 @@ tier: edit
 languages: java
 ---
 
-- [record-value-types] In Java 16 or later, declare value types and DTOs as records.
+- [record-value-types] Declare value types and DTOs as records in Java 16 or later.
   prefer: record Money(BigDecimal amount, Currency currency) {}
   avoid: a class with private fields, getters, equals, and hashCode for the same data
 - [finalize-fields-by-default] Declare fields `final` unless the object reassigns them after construction.
@@ -20,7 +20,7 @@ languages: java
 - [inject-through-constructors] Inject dependencies through constructor parameters instead of field injection.
   prefer: OrderService(OrderRepository orders) { this.orders = orders; }
   avoid: @Autowired private OrderRepository orders;
-- [seal-closed-hierarchies] In Java 17 or later, declare a closed set of domain variants as a sealed interface and switch over it without a default branch.
+- [seal-closed-hierarchies] Declare a closed set of domain variants as a sealed interface and switch over it without a default branch in Java 17 or later.
   prefer: sealed interface Payment permits Card, Transfer {}
   avoid: an open Payment interface checked with instanceof chains
 - [bind-instanceof-patterns] Bind the variable in an `instanceof` pattern instead of casting after the check.

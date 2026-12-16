@@ -3,7 +3,7 @@ surface: architecture
 tier: prompt
 ---
 
-- [inject-with-inject-function] In new Angular classes, obtain dependencies with `inject()` instead of constructor parameters.
+- [inject-with-inject-function] Obtain dependencies with `inject()` instead of constructor parameters in new Angular classes.
   prefer: private http = inject(HttpClient);
   avoid: constructor(private http: HttpClient) {}
 - [provide-values-through-tokens] Provide non-class dependencies such as URLs and settings through an `InjectionToken`.

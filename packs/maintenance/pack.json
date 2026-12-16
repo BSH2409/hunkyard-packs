@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "name": "maintenance",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "author": "hunkyard",
-  "created_at": "2026-12-08T07:54:46Z",
-  "digest": "1fb6d6a71ebad8470e1804a713d72d5e9a56cc3713f5d64030794bb65a357a10",
+  "created_at": "2026-12-16T20:39:47Z",
+  "digest": "afa9c5fe1d6afd37bf0f544d51c75aa9185d211bf7e2fdf368eab545ccb4485b",
   "title": "Maintenance",
   "emoji": "🧰"
 }

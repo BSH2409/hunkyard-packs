@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "name": "naming",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "author": "hunkyard",
-  "created_at": "2026-12-05T07:32:11Z",
-  "digest": "0ea0f27e719cb1fec7a7949ece2ddefda989f52da5cbbaf12a5e7a192b4db2d9",
+  "created_at": "2026-12-16T20:39:47Z",
+  "digest": "7528f3323843fda430f22c4657bf3d8b171bef62e60dea5dd98cfb4830dd020e",
   "title": "Namesmith",
   "emoji": "🏷️",
   "lines": [

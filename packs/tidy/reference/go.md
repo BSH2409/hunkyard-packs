@@ -4,13 +4,13 @@ tier: edit
 languages: go
 ---
 
-- [group-receiver-methods] In Go files with methods on several receiver types, keep each type's methods together.
-- [place-constructor] In Go files that define a type and its constructor, place the constructor between the type declaration and its methods.
-- [group-related-package-vars] When Go package variables serve the same purpose and their initializer order can be preserved, put them in one parenthesized `var` group.
-- [separate-embedded-fields] In a new Go struct with embedded and named fields, put the embedded fields in their own group at the top.
-- [place-interface-assertions] When declaring a Go interface conformance assertion, place it beside the type whose method set it checks.
-- [group-go-imports] In Go import blocks, put standard-library paths first in a group separated by a blank line from other paths.
-- [place-go-declarations-before-functions] In a new Go file, put its package-level types and values before the functions that use them, keeping related type sections together.
+- [group-receiver-methods] Keep each type's methods together in a Go file with methods on several receiver types.
+- [place-constructor] Place a Go type's constructor between the type declaration and its methods.
+- [group-related-package-vars] Put Go package variables that serve the same purpose in one parenthesized `var` group when their initializer order can be preserved.
+- [separate-embedded-fields] Put the embedded fields of a new Go struct in their own group at the top, above the named fields.
+- [place-interface-assertions] Place a Go interface conformance assertion beside the type whose method set it checks.
+- [group-go-imports] Put standard-library paths first in a group separated by a blank line from other paths in Go import blocks.
+- [place-go-declarations-before-functions] Put a new Go file's package-level types and values before the functions that use them, keeping related type sections together.
 - [order-go-receiver-methods] Within a Go receiver's method group, put exported methods before unexported methods.
-- [place-go-free-helpers] In a Go file with a receiver group, put standalone private helpers for that group below its methods.
-- [group-go-package-constants] When related Go package constants have explicit independent values, declare them in one parenthesized `const` group.
+- [place-go-free-helpers] Put standalone private helpers for a Go receiver group below its methods.
+- [group-go-package-constants] Declare related Go package constants with explicit independent values in one parenthesized `const` group.

@@ -17,7 +17,7 @@ paths: *.html, **/*.html, *.css, **/*.css, *.scss, **/*.scss, *.tsx, **/*.tsx, *
 - [defer-third-party-scripts] Load third-party scripts with `async` or `defer`.
   prefer: chat widget script tag with the defer attribute
   avoid: chat widget script tag that blocks parsing
-- [import-heavy-libraries-lazily] When a heavy library serves one interaction or route, load it with a dynamic import at that point.
+- [import-heavy-libraries-lazily] Load a heavy library that serves one interaction or route with a dynamic import at that point.
   prefer: const { Chart } = await import("chart.js")
   avoid: import { Chart } from "chart.js" in the app entry module
 - [observe-element-visibility] Detect when elements enter the viewport with `IntersectionObserver` instead of a scroll event handler.

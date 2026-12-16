@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "name": "comments",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "author": "hunkyard",
-  "created_at": "2026-12-05T07:32:09Z",
-  "digest": "c1b275bb730c44cdfddb42a8626e2b53c6da6f59803ebbd1d17e6e0a96513d86",
+  "created_at": "2026-12-16T20:39:46Z",
+  "digest": "6d323b87b5bdaa2e83af1b73bfa91cecbda4cd191ba102d9048549af8eb7e1ea",
   "title": "Quiet Code",
   "emoji": "🤫",
   "lines": [

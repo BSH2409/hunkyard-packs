@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "name": "go",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "author": "hunkyard",
-  "created_at": "2026-12-05T07:32:10Z",
-  "digest": "5d18860fe1096682faa90646fedd6274b9ee9c8a4d6c9b95a4e940e8c9dd995e",
+  "created_at": "2026-12-16T20:39:47Z",
+  "digest": "4076e2ebe4d4eb5a12ae92d4b87de910168da6af598f3b37b40816da86905cb8",
   "title": "Gopher",
   "emoji": "🐹",
   "lines": [

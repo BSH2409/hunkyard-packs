@@ -4,5 +4,5 @@ tier: core
 languages: all
 ---
 
-- [read-callers] Before changing shared behavior, read the affected call sites to see what they rely on.
-- [review-final-diff] Before handing off changes, review the complete diff against the requested behavior as one change.
+- [read-callers] Read the affected call sites to see what they rely on before changing shared behavior.
+- [review-final-diff] Review the complete diff against the requested behavior as one change before handing off changes.

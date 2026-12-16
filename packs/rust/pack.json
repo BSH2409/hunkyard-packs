@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "name": "rust",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": "hunkyard",
-  "created_at": "2026-12-12T00:00:00Z",
-  "digest": "6f4bf549614e3856d11b15a2b706964b16104a7898c5e83d2765e818c36aecfe",
+  "created_at": "2026-12-16T20:39:47Z",
+  "digest": "432c9c9e643c8ace7af9298e5cfa58c830c58263501f63160eda61e41d0841f0",
   "title": "Borrow Checker",
   "emoji": "🦀",
   "lines": [

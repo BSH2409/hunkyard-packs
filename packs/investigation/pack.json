@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "name": "investigation",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "author": "hunkyard",
-  "created_at": "2026-12-08T07:54:46Z",
-  "digest": "9e945b158dcf20ee0b0c93bdfdca1e8d0a0f08cc0d2d1d0851b7ad2a41b6ccba",
+  "created_at": "2026-12-16T20:39:47Z",
+  "digest": "adb8d52b9ebca728aa9966f369e9df5aa5677daedee512516137f2971a9a619e",
   "title": "Sherlock",
   "emoji": "🔎",
   "lines": [
