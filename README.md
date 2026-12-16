@@ -168,9 +168,11 @@ and a key is never reused for a different rule.
 
 ## Writing rules
 
-Rules follow Hunkyard's rule-writing convention:
+Rules follow Hunkyard's rule-writing convention. The
+[rule-writing guide](docs/rule-writing.md) gives it in full, with the research
+behind it.
 
-- One imperative sentence, one behaviour, condition first: "When …, …".
+- One imperative sentence, one behaviour, action first: "Use … when …".
 - Say what to do; a prohibition names its replacement.
 - Checkable in a diff, a test run or the commands that were run.
 - No "always", "never", "must" or hedges; at most 240 characters.
