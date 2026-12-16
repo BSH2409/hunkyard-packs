@@ -21,4 +21,4 @@ paths: *.vue, **/*.vue
   avoid: v-for="auction in auctions" v-if="auction.isOpen"
 - [type-props-and-emits] Declare props and emits with type-based `defineProps<Props>()` and `defineEmits<Events>()`.
 - [clean-up-on-unmount] Remove the timers, listeners, and subscriptions a component creates in `onUnmounted`.
-- [read-dom-after-next-tick] After changing state, await `nextTick()` before reading or measuring the DOM.
+- [read-dom-after-next-tick] Await `nextTick()` before reading or measuring the DOM after changing state.

@@ -8,7 +8,7 @@ paths: *.dart, **/*.dart
 - [handle-null-without-bang] Handle a nullable value with `?.`, `??`, a null check, or a pattern instead of `!` unless null there is a programming error.
   prefer: final name = user?.name ?? 'Guest';
   avoid: final name = user!.name;
-- [check-mounted-after-await] After an `await` in a widget, check `context.mounted` before using its `BuildContext`.
+- [check-mounted-after-await] Check `context.mounted` before using a widget's `BuildContext` after an `await`.
   prefer: await save(); if (!context.mounted) return; Navigator.of(context).pop();
   avoid: await save(); Navigator.of(context).pop();
 - [await-or-mark-unawaited] Await each `Future` or wrap an intentional fire-and-forget call in `unawaited()`.

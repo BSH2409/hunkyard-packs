@@ -11,10 +11,10 @@ languages: php
 - [readonly-value-objects] Declare DTOs and value objects with `readonly` properties set through the constructor.
   prefer: public function __construct(public readonly Money $total) {}
   avoid: public Money $total; with a public setter
-- [replace-shape-arrays-with-dtos] When an associative array carries a fixed request, command, or API payload shape, replace it with a DTO class.
+- [replace-shape-arrays-with-dtos] Replace an associative array that carries a fixed request, command, or API payload shape with a DTO class.
   prefer: new CreateInvoice(customerId: $id, lines: $lines)
   avoid: ['customer_id' => $id, 'lines' => $lines]
-- [throw-instead-of-false] In new code, signal failures by throwing an exception instead of returning `false` or `null`.
+- [throw-instead-of-false] Signal failures by throwing an exception instead of returning `false` or `null` in new code.
 - [inject-collaborators] Pass collaborators through the constructor instead of resolving them from a service locator inside methods.
   prefer: public function __construct(private InvoiceMailer $mailer) {}
   avoid: app(InvoiceMailer::class)->send($invoice)

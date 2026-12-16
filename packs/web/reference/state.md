@@ -9,5 +9,5 @@ paths: *.tsx, **/*.tsx, *.jsx, **/*.jsx, *.vue, **/*.vue, *.svelte, **/*.svelte,
   prefer: /invoices?status=overdue&page=2
   avoid: filters held only in component state
 - [cache-server-state-separately] Hold data fetched from the server in a server-state cache instead of copying it into a client store.
-- [roll-back-failed-optimistic-updates] When applying an optimistic update, keep the previous state, restore it if the request fails, and show the failure to the user.
+- [roll-back-failed-optimistic-updates] Keep the previous state when applying an optimistic update, restore it if the request fails, and show the failure to the user.
 - [load-view-data-in-parallel] Fetch a view's independent data in parallel instead of in a parent-then-child request chain.

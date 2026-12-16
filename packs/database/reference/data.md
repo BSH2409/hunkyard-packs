@@ -14,9 +14,9 @@ languages: all
 - [type-temporal-columns] Store calendar dates and timestamps in the database's temporal types instead of text.
   prefer: service_date DATE
   avoid: service_date TEXT
-- [retain-table-timestamps] When simplifying an existing table, retain its creation and update timestamps.
+- [retain-table-timestamps] Retain an existing table's creation and update timestamps when simplifying it.
   prefer: orders(id, total, created_at, updated_at)
   avoid: orders(id, total)
-- [use-atomic-uniqueness] When concurrent callers can create the same logical record, let a uniqueness constraint arbitrate insertion instead of checking existence before insertion.
+- [use-atomic-uniqueness] Let a uniqueness constraint arbitrate insertion instead of checking existence before insertion when concurrent callers can create the same logical record.
   prefer: INSERT … ON CONFLICT DO NOTHING
   avoid: SELECT … WHERE key = ? followed by INSERT

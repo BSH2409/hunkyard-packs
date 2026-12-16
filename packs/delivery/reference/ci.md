@@ -4,10 +4,10 @@ tier: prompt
 languages: all
 ---
 
-- [reproduce-ci-environment] When investigating a CI-only failure, capture the failing revision, job, runtime, and relevant seed or shard before changing the code or test.
-- [preserve-required-ci-checks] When changing pipeline triggers, verify that the required checks still run for the protected merge and release paths.
-- [verify-build-from-clean-state] When changing how a release artifact is built, verify it from a clean checkout or runner with the declared build inputs.
-- [promote-verified-artifact] When preparing an authorized deployment, promote the versioned artifact that passed the release checks.
-- [stage-pipeline-tests-by-cost] When selecting pipeline checks, run fast deterministic checks early and reserve costlier suites for the boundaries they verify.
-- [preserve-first-test-failure] When rerunning a failed test in CI, keep the first failure and its diagnostics visible.
-- [keep-quarantined-tests-visible] When removing a confirmed flaky test from a blocking gate, keep it running visibly and link the repair to an owner.
+- [reproduce-ci-environment] Capture the failing revision, job, runtime, and relevant seed or shard before changing the code or test when investigating a CI-only failure.
+- [preserve-required-ci-checks] Verify that the required checks still run for the protected merge and release paths when changing pipeline triggers.
+- [verify-build-from-clean-state] Verify a changed release-artifact build from a clean checkout or runner with the declared build inputs.
+- [promote-verified-artifact] Promote the versioned artifact that passed the release checks when preparing an authorized deployment.
+- [stage-pipeline-tests-by-cost] Run fast deterministic checks early and reserve costlier suites for the boundaries they verify when selecting pipeline checks.
+- [preserve-first-test-failure] Keep the first failure and its diagnostics visible when rerunning a failed test in CI.
+- [keep-quarantined-tests-visible] Keep a confirmed flaky test removed from a blocking gate running visibly, and link its repair to an owner.

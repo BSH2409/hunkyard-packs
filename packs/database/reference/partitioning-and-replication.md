@@ -4,8 +4,8 @@ tier: prompt
 languages: all
 ---
 
-- [choose-partition-key] When partitioning data, choose a key that keeps common queries within one partition and spreads writes across partitions.
+- [choose-partition-key] Choose a key that keeps common queries within one partition and spreads writes across partitions when partitioning data.
   prefer: partition orders by account_id
   avoid: partition orders by created_on date
-- [declare-failover-loss-window] When failover can promote an asynchronously replicated copy, state the window of writes that may be lost and how they are detected after promotion.
-- [repair-denormalized-copies] When denormalizing data, name the authoritative source of each copy and the process that detects and repairs drift.
+- [declare-failover-loss-window] State the window of writes that may be lost, and how they are detected after promotion, when failover can promote an asynchronously replicated copy.
+- [repair-denormalized-copies] Name the authoritative source of each copy and the process that detects and repairs drift when denormalizing data.
