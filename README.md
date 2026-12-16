@@ -178,9 +178,8 @@ behind it.
 - No "always", "never", "must" or hedges; at most 240 characters.
 - An example only when the pattern is easier to show than to say.
 
-Keep a reference file to about 12 bullets with the most important first: the
-order is the priority when not everything fits. Leave out anything a capable
-agent never gets wrong.
+Keep a reference file to about 12 bullets, the most important first, and leave
+out anything a capable agent never gets wrong.
 
 ## Checking a change
 
