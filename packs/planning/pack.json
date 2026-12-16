@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "name": "planning",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": "hunkyard",
-  "created_at": "2026-12-08T07:56:00Z",
-  "digest": "79e2234e12ad172d5ae48c0ebaf1d4e8af6cf05935d16a6064e2bd266126a369",
+  "created_at": "2026-12-16T20:39:47Z",
+  "digest": "05073deaee6932d95e330eccd3aad5712be1d2c989e6c1201db274987d8c9241",
   "title": "Planning",
   "emoji": "🧭"
 }

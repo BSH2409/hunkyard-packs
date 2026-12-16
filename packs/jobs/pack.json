@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "name": "jobs",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "author": "hunkyard",
-  "created_at": "2026-12-05T07:32:11Z",
-  "digest": "a1ddc907cfe4614dd1a9b3451c018b10ee91f8fe854d5f25502f42a22887cd0b",
+  "created_at": "2026-12-16T20:39:47Z",
+  "digest": "3fb0977497863708cdf18d7252ef3b53f3ade895af91b3336ece71d3256c4dc1",
   "title": "Night Shift",
   "emoji": "🌙",
   "lines": [

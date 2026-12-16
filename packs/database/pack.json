@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "name": "database",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "author": "hunkyard",
-  "created_at": "2026-12-05T07:32:10Z",
-  "digest": "5ffa3f3b8bea329adb929595f769e8fe786bce525fae781f3aaeae60f56a8b5c",
+  "created_at": "2026-12-16T20:39:46Z",
+  "digest": "63c0acf9e9b97cc19dcd5cfd3d74e914444a09ab5e8042aab723fa332fe1a49f",
   "title": "Vault",
   "emoji": "🗄️",
   "lines": [

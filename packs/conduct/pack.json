@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "name": "conduct",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "author": "hunkyard",
-  "created_at": "2026-12-05T07:32:09Z",
-  "digest": "fcb07cf9f86f523cc80b2cf48395fed8944f710e1280c54de314addfcf986143",
+  "created_at": "2026-12-16T20:39:46Z",
+  "digest": "9107050301d553228d3e38e916c21d1f0795d944052df026bf7c7e93a8f00b1e",
   "title": "Seatbelt",
   "emoji": "🦺",
   "lines": [

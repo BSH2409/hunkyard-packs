@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "name": "python",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": "hunkyard",
-  "created_at": "2026-12-12T00:00:00Z",
-  "digest": "c984d43bfb8f817f59d7d93c2c94359adb6b446f9101e839b5834df4d085d784",
+  "created_at": "2026-12-16T20:39:47Z",
+  "digest": "88605053f674fd5d98433289965f861e9a599640122612f5b1422e2fba78dc7e",
   "title": "Pythonista",
   "emoji": "🐍",
   "lines": [
