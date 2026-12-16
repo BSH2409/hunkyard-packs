@@ -9,7 +9,7 @@ reverses rules, open an issue first so we can agree on the scope.
 ## Making a change
 
 - Follow the [pack format](README.md#pack-format) and the
-  [rule-writing convention](README.md#writing-rules).
+  [rule-writing guide](docs/rule-writing.md).
 - Keep a rule's key when you reword it, and never reuse a key for a different
   rule.
 - Seal every pack you change and bump its version as described in

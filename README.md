@@ -158,7 +158,7 @@ paths: db/migrate/**
 Each rule is one bullet with a stable key, optionally followed by an example:
 
 ```
-- [word-arrays] When an array holds only plain words, write it as a `%w` literal.
+- [word-arrays] Write an array of only plain words as a `%w` literal.
   prefer: %w[small large]
   avoid: ['small', 'large']
 ```
@@ -168,17 +168,18 @@ and a key is never reused for a different rule.
 
 ## Writing rules
 
-Rules follow Hunkyard's rule-writing convention:
+Rules follow Hunkyard's rule-writing convention. The
+[rule-writing guide](docs/rule-writing.md) gives it in full, with the research
+behind it.
 
-- One imperative sentence, one behaviour, condition first: "When …, …".
+- One imperative sentence, one behaviour, action first: "Use … when …".
 - Say what to do; a prohibition names its replacement.
 - Checkable in a diff, a test run or the commands that were run.
 - No "always", "never", "must" or hedges; at most 240 characters.
 - An example only when the pattern is easier to show than to say.
 
-Keep a reference file to about 12 bullets with the most important first: the
-order is the priority when not everything fits. Leave out anything a capable
-agent never gets wrong.
+Keep a reference file to about 12 bullets, the most important first, and leave
+out anything a capable agent never gets wrong.
 
 ## Checking a change
 
