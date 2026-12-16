@@ -48,7 +48,7 @@ keys and kits. Update with `hunkyard update`, or from 1.x with the installer.
 | `ruby` | 💎 Rubyist | 25 | edit |
 | `rust` | 🦀 Borrow Checker | 14 | edit |
 | `scaling` | 📈 Headroom | 20 | prompt |
-| `security` | 🔒 Paranoid | 39 | core, prompt |
+| `security` | 🔒 Paranoid | 146 | core, edit, prompt |
 | `swift` | 🐦 Swiftly | 10 | edit |
 | `teamwork` | 🤝 Teamwork | 12 | prompt |
 | `testing` | 🧪 Lab Rat | 28 | edit, prompt |

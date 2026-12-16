@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "name": "security",
-  "version": "0.3.1",
-  "created_at": "2026-12-16T20:39:47Z",
-  "digest": "669bfc5f407c9e43cbc68b576da576b7999c575dbad3ebb59afcadd428b6aa13",
+  "version": "0.4.0",
+  "created_at": "2026-12-16T21:52:53Z",
+  "digest": "2d8d26bac250601158160107f070137bc8fabe257ce619e7d98dc8fdd6cb8a1f",
   "title": "Paranoid",
   "emoji": "🔒",
   "lines": [
