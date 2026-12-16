@@ -158,7 +158,7 @@ paths: db/migrate/**
 Each rule is one bullet with a stable key, optionally followed by an example:
 
 ```
-- [word-arrays] When an array holds only plain words, write it as a `%w` literal.
+- [word-arrays] Write an array of only plain words as a `%w` literal.
   prefer: %w[small large]
   avoid: ['small', 'large']
 ```
