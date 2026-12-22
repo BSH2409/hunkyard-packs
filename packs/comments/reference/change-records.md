@@ -4,7 +4,6 @@ tier: prompt
 languages: all
 ---
 
-- [keep-fix-history-in-change-records] Record issue numbers, fix dates, and accounts of past fixes in change records instead of implementation comments.
 - [summarize-change-in-subject] Write a commit or pull request title that identifies the changed behavior or component.
   prefer: Preserve cart contents when checkout expires
   avoid: Fix checkout

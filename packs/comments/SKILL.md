@@ -11,4 +11,5 @@ Keep the reasons worth preserving and describe the system readers actually use.
 
 - [change-records](reference/change-records.md)
 - [comments](reference/comments.md)
+- [core](reference/core.md)
 - [documentation](reference/documentation.md)
