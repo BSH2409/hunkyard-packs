@@ -16,7 +16,3 @@ languages: go
 - [narrow-channel-direction] Declare the channel direction in the parameter type of a function that only receives from or only sends to a channel.
   prefer: func consume(events <-chan Event)
   avoid: func consume(events chan Event)
-- [propagate-caller-context] Pass the caller's context or a context derived from it to downstream operations in the same request.
-- [defer-context-cancel] Defer the cancel function right after deriving a context, unless the context has to outlive the function.
-  prefer: ctx, cancel := context.WithTimeout(ctx, 5*time.Second); defer cancel()
-  avoid: ctx, _ := context.WithTimeout(ctx, 5*time.Second)

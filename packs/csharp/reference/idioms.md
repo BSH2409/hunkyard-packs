@@ -15,6 +15,3 @@ languages: csharp
   prefer: public SmtpSender(IOptions<SmtpOptions> options)
   avoid: var host = configuration["Smtp:Host"];
 - [replace-dynamic-with-types] Use generics or explicit models instead of `dynamic` in application code.
-- [await-instead-of-blocking] Await asynchronous calls instead of blocking on `.Result` or `.Wait()`.
-  prefer: var order = await orders.FindAsync(id);
-  avoid: var order = orders.FindAsync(id).Result;

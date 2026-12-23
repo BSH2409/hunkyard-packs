@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "name": "errors",
-  "version": "0.2.2",
+  "version": "1.0.0",
   "author": "hunkyard",
-  "created_at": "2026-12-23T06:29:53Z",
-  "digest": "39a22abbf87a3c31378663650a1cb23fa4b2eb6cfac92603509e4f2b7956b874",
+  "created_at": "2026-12-23T06:41:51Z",
+  "digest": "112b7cb2f882a91b80bc0cfb610f064ef30e9f5ae7673c58cc384cd2d345fab7",
   "title": "Tripwire",
   "emoji": "🧨",
   "lines": [

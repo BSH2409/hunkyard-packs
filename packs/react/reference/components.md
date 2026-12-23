@@ -21,6 +21,3 @@ paths: *.tsx, **/*.tsx, *.jsx, **/*.jsx
   avoid: <SaveButton saving={isSaving} />
 - [scope-context-to-slow-state] Share infrequently changing app-wide state such as theme, locale, or session through context, and keep frequently updated shared state in an external store.
 - [place-suspense-near-data] Place Suspense boundaries around the components that wait for data instead of only at the route root.
-- [key-lists-by-identity] Key each item of a rendered list that can reorder, insert, or delete items by a stable identifier from its data.
-  prefer: <InvoiceRow key={invoice.id} invoice={invoice} />
-  avoid: <InvoiceRow key={index} invoice={invoice} />

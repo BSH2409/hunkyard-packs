@@ -12,4 +12,3 @@ languages: all
 - [wrap-sequence-items] Put one item per line when a collection literal or argument list wraps, except in rows of short numbers.
 - [wrap-boolean-clauses] Break a long boolean expression at its operators, one clause per line.
 - [separate-statements] Put each statement on its own line instead of chaining statements with separators.
-- [wrap-inline-callbacks] Put the body of an inline callback with several statements on its own indented lines.

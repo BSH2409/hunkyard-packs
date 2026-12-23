@@ -19,4 +19,3 @@ languages: go
 - [return-nil-success-error] Return literal `nil` on success from a function with an `error` result instead of a typed error pointer that may be nil.
   prefer: if readErr != nil { return readErr }; return nil
   avoid: var readErr *ReadError; return readErr
-- [return-error-from-library] Return an `error` instead of panicking or terminating the process when a library operation fails in a way its caller can handle.

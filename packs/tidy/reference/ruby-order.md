@@ -15,6 +15,3 @@ languages: ruby
 - [space-ruby-visibility-markers] Leave one blank line before and after a standalone `private` or `protected` in Ruby.
 - [nest-namespace-blocks] Declare the namespaces of a new Ruby file as nested `module` and `class` blocks instead of the compact `A::B::C` form.
 - [group-inclusion-macros] Order the mixin lines of a new Ruby class as `extend`, `include` and `prepend`.
-- [place-initialize-first] Put `initialize` before the public instance methods of a Ruby class.
-- [separate-ruby-magic-comments] Leave one blank line after the last Ruby magic comment.
-- [separate-ruby-methods] Leave one blank line between Ruby method definitions.

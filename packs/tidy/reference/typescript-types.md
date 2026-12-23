@@ -11,10 +11,3 @@ languages: typescript
   prefer: { width: number; height?: number }
   avoid: { height?: number; width: number }
 - [wrap-ts-intersection-members] Put each member of a wrapped TypeScript intersection on its own line, starting with an ampersand.
-- [wrap-ts-union-members] Put each member of a wrapped TypeScript union on its own line, starting with a vertical bar.
-- [space-ts-type-annotation-colons] Put one space after the colon of a TypeScript type annotation and none before it.
-  prefer: const width: number = 2
-  avoid: const width :number = 2
-- [tight-ts-optional-marker] Put the question mark directly after the name in a TypeScript optional declaration.
-  prefer: width?: number
-  avoid: width ?: number

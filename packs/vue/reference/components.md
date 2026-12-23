@@ -21,4 +21,3 @@ paths: *.vue, **/*.vue
 - [type-props-and-emits] Declare props and emits in TypeScript components with `defineProps<Props>()` and `defineEmits<Events>()`.
 - [clean-up-on-unmount] Use `onUnmounted` to remove the timers, listeners and subscriptions a component creates.
 - [read-dom-after-next-tick] Await `nextTick()` before reading or measuring the DOM after changing state.
-- [keep-computed-pure] Keep computed getters free of side effects, async work, and DOM access.

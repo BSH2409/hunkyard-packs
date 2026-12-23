@@ -21,16 +21,6 @@ languages: ruby
   prefer: box.resize(width)
   avoid: box.resize width
 - [expand-ruby-nested-ternaries] Write a Ruby conditional with more than two outcomes as `if…elsif…else` instead of a nested ternary.
-- [parenthesize-ruby-def-parameters] Wrap a Ruby method's parameter list in parentheses.
-  prefer: def resize(width)
-  avoid: def resize width
-- [omit-empty-ruby-def-parentheses] Omit the parentheses of a Ruby method that takes no parameters.
-  prefer: def reset
-  avoid: def reset()
-- [omit-empty-ruby-call-parentheses] Omit the empty parentheses of a Ruby call that has an explicit receiver and no arguments.
-  prefer: box.reset
-  avoid: box.reset()
 - [choose-ruby-block-delimiters] Use braces for single-line Ruby blocks and `do…end` for multiline ones, except in DSLs with their own form.
   prefer: items.each { |item| emit(item) }
   avoid: items.each do |item| emit(item) end
-- [limit-ruby-modifier-conditionals] Use modifier `if` and `unless` only for a single statement that fits on one line with its condition.

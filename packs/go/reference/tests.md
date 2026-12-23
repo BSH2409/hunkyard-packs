@@ -17,4 +17,3 @@ paths: *_test.go, **/*_test.go
   prefer: path := filepath.Join(t.TempDir(), "cache")
   avoid: path := filepath.Join(os.TempDir(), "cache")
 - [run-tests-with-race] Run `go test -race` on a changed package that starts goroutines or shares memory across them.
-- [mark-test-helper] Call `t.Helper()` at the start of a test helper that reports failures, so that the failure points to the caller.

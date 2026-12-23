@@ -10,4 +10,3 @@ languages: all
 - [control-clock] Set the time through the code's clock or the test framework when an assertion depends on it.
 - [wait-for-condition] Use a completion signal or a bounded condition wait instead of a fixed sleep when a test waits for asynchronous work.
 - [restore-test-global-state] Restore in teardown any process-wide state a test changes, so that it is restored after a failed assertion too.
-- [fixture-matches-contract] Build fixtures for valid input from values that production would accept.

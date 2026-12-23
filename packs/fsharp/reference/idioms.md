@@ -19,4 +19,3 @@ paths: *.fs, **/*.fs, *.fsi, **/*.fsi, *.fsx, **/*.fsx
   avoid: order.Status <- Shipped
 - [match-instead-of-if-chains] Use pattern matching instead of `if`/`elif` chains to branch over a union or tuple.
 - [inject-functions-as-parameters] Pass dependencies to new functions as parameters or a record of functions, keeping interfaces for .NET interop boundaries.
-- [return-option-for-absence] Represent a missing value with `Option` instead of `null`.

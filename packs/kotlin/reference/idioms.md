@@ -17,6 +17,3 @@ languages: kotlin
   prefer: sealed interface UiState { data object Loading : UiState; data class Loaded(val items: List<Item>) : UiState }
   avoid: data class UiState(val isLoading: Boolean, val items: List<Item>?, val error: String?)
 - [scope-extensions-narrowly] Define extension functions on the specific receiver type they serve instead of `Any` or broad generic types.
-- [name-interfaces-by-behavior] Name interfaces for their behavior without an `I` prefix.
-  prefer: interface Clickable
-  avoid: interface IClickable

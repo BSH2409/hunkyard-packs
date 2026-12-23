@@ -12,5 +12,4 @@ languages: go
 - [group-go-imports] Put standard-library paths first in a group separated by a blank line from other paths in Go import blocks.
 - [place-go-declarations-before-functions] Put a new Go file's package-level types and values before the functions that use them, with a type's constructor and methods right after it.
 - [place-go-free-helpers] Put standalone private helpers for a Go receiver group below its methods.
-- [place-constructor] Place a Go type's constructor between the type declaration and its methods.
 - [order-go-receiver-methods] Put a Go type's exported methods before its unexported ones.
