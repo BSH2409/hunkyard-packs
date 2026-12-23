@@ -11,6 +11,6 @@ languages: all
 - [map-expected-errors-at-boundary] Translate a known domain failure to its public error code or status at the interface boundary.
   prefer: VersionConflict maps to 409 at the HTTP boundary
   avoid: Domain operation raises Http409
-- [add-context-on-wrap] State the failed operation that the underlying error leaves unclear when adding an error wrapper.
+- [add-context-on-wrap] Name the operation that failed when wrapping an error.
   prefer: Read invoice: connection closed
   avoid: Request failed: connection closed

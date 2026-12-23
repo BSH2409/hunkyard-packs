@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "name": "rails",
-  "version": "0.3.1",
+  "version": "0.4.0",
   "author": "hunkyard",
-  "created_at": "2026-12-16T20:39:47Z",
-  "digest": "139cb94f64e28eeccd6f11061526c0761e08cf1ec5e73058a2ff61206b60f9db",
+  "created_at": "2026-12-23T06:29:53Z",
+  "digest": "8152c73d23cfdb6c36bea52c207fb9d4ef8257f67bf5773e2e2fe86895de2010",
   "title": "Railway",
   "emoji": "🛤️",
   "lines": [

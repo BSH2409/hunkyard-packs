@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "name": "java",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "author": "hunkyard",
-  "created_at": "2026-12-16T20:39:47Z",
-  "digest": "6301b5699adbebe421b759e8239218a5319b5faef8c134127941dd79295fb662",
+  "created_at": "2026-12-23T06:29:53Z",
+  "digest": "d4c2c13af0f36928b5181b626344d5e25750e0c2b0bce02281c46bba1f3b09bc",
   "title": "Bytecode",
   "emoji": "☕",
   "lines": [

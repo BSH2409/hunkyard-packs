@@ -2,6 +2,7 @@
 surface: testing
 tier: edit
 languages: python
+paths: test_*.py, **/test_*.py, *_test.py, **/*_test.py, conftest.py, **/conftest.py
 ---
 
 - [parametrize-input-cases] Combine tests that differ only by inputs and expected values with `pytest.mark.parametrize`, giving each case an id.
@@ -13,5 +14,5 @@ languages: python
 - [use-tmp-path] Write test files under pytest's `tmp_path` fixture.
   prefer: report_path = tmp_path / "report.csv"
   avoid: report_path = Path("/tmp/report.csv")
-- [override-exact-dependency] Override the exact callable passed to `Depends` and clear `app.dependency_overrides` in teardown in FastAPI tests.
+- [override-exact-dependency] Override the same callable that the route passes to `Depends`, and clear `app.dependency_overrides` in teardown.
 - [register-pytest-markers] Register each custom pytest marker in the project's pytest configuration and run with `--strict-markers`.

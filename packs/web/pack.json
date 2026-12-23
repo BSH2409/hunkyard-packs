@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "name": "web",
-  "version": "0.1.1",
-  "created_at": "2026-12-16T20:39:47Z",
-  "digest": "ea78bd9e4662d69ea67492a7690cf04188f6e88755e19147af8e340938443439",
+  "version": "0.2.0",
+  "created_at": "2026-12-23T06:29:53Z",
+  "digest": "fe173363241f2d5c68f88b92f539a596afbfe278734053ca9bb9a902b4dccc83",
   "title": "First Paint",
   "emoji": "🌐",
   "lines": [

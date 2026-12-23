@@ -5,12 +5,12 @@ languages: ruby
 paths: db/migrate/*.rb, db/migrate/**/*.rb
 ---
 
-- [ignore-column-before-drop] Ship an Active Record model change that appends a deployed column to `ignored_columns` before dropping it.
-- [concurrent-index-dsl] Add `disable_ddl_transaction!` to that migration class when using `algorithm: :concurrently` in a PostgreSQL migration.
-- [deferred-constraint-dsl] Add a PostgreSQL foreign key or check constraint with `validate: false`, validating it later with `validate_foreign_key` or `validate_check_constraint`, when staging its validation.
-  prefer: add_foreign_key :items, :orders, validate: false
+- [ignore-column-before-drop] Add a column to the model's `ignored_columns` and deploy that before the migration that drops the column.
+- [concurrent-index-dsl] Call `disable_ddl_transaction!` in a PostgreSQL migration that uses `algorithm: :concurrently`.
+- [deferred-constraint-dsl] Add a foreign key or check constraint to a large live PostgreSQL table with `validate: false`, and validate it in a later migration.
+  prefer: add_foreign_key :items, :orders, validate: false; later: validate_foreign_key :items, :orders
   avoid: add_foreign_key :items, :orders
 - [avoid-live-model-in-migration] Use SQL or a migration-local model instead of the application model when a migration changes existing rows.
-- [make-change-reversible] Use explicit `up` and `down` methods or a `reversible` block when Rails cannot reverse a migration operation in `change`.
-- [one-table-per-migration] Keep a new table's `create_table` in a dedicated migration, with the indexes and constraints that can be installed with it.
-- [timestamp-new-tables] Declare `t.timestamps` for creation and update times when creating an application table.
+- [make-change-reversible] Write `up` and `down`, or a `reversible` block, for a migration operation that Rails cannot reverse in `change`.
+- [one-table-per-migration] Create each new table in its own migration, together with its indexes and constraints.
+- [timestamp-new-tables] Give each new application table `t.timestamps`.

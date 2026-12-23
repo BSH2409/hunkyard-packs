@@ -12,17 +12,17 @@ languages: all
   prefer: index.query(vector, top_k=8, filter={"tenant_id": session.tenant_id})
   avoid: index.query(vector, top_k=8)
 - [handle-model-output-as-untrusted] Treat model output and tool-call arguments as untrusted input when they reach SQL, HTML, a shell, a file path or an outbound request.
-- [confirm-consequential-tool-calls] Require the user's approval in application code, shown with the exact tool arguments, before executing a tool call that sends, pays, deletes, publishes or changes access.
-- [expose-narrow-tools] Define tools as fixed operations with typed parameters instead of exposing a general shell, raw-SQL, arbitrary-URL fetch or generic HTTP tool to the model.
+- [confirm-consequential-tool-calls] Require the user's approval in application code, shown with the exact arguments, before a tool call that sends, pays, deletes or changes access, unless they set it up to run unattended.
+- [expose-narrow-tools] Define a product assistant's tools as fixed operations with typed parameters instead of a general shell, raw SQL, URL fetch or HTTP tool.
   prefer: tools = [lookup_order(order_id), list_open_invoices(limit)]
   avoid: tools = [run_sql(query), http_request(method, url, body)]
 - [gate-exfiltration-paths] Remove outbound-communication tools, or gate each call on user approval, in an agent run that both reads untrusted content and can access private data.
 - [block-auto-loading-urls-in-model-output] Strip or proxy images and other auto-loading URLs outside an allowlisted set of hosts when rendering model-produced Markdown or HTML.
-  prefer: renderMarkdown(reply, { allowedImageHosts: trustedHosts, html: false })
-  avoid: container.innerHTML = marked.parse(reply)
+  prefer: renderMarkdown(reply, { allowedImageHosts: trustedHosts })
+  avoid: renderMarkdown(reply)
 - [sandbox-model-generated-code] Run model-generated code in a sandbox without host filesystem, credentials or network access instead of passing it to `eval`, `exec` or a host shell.
 - [keep-secrets-out-of-model-context] Hold API keys, connection strings and credentials in the tool handler that uses them instead of placing them in a system prompt, tool description or tool result.
-- [isolate-conversation-state-per-user] Key conversation history, agent memory and prompt or response caches by the authenticated user and tenant.
+- [isolate-conversation-state-per-user] Key conversation history, agent memory and caches of personalized responses by the authenticated user and tenant.
   prefer: cache_key = (session.tenant_id, session.user_id, model, sha256(prompt))
   avoid: cache_key = sha256(prompt)
-- [validate-model-structured-output] Validate model output that code acts on against a schema with enumerated values, and reject a failed, truncated or refused response instead of repairing or partly using it.
+- [validate-model-structured-output] Validate model output that code acts on against a schema, with enumerated values for closed sets, and reject a failed, truncated or refused response.

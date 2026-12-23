@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "name": "php",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "author": "hunkyard",
-  "created_at": "2026-12-16T20:39:47Z",
-  "digest": "edd41cbedea82680495728ee9a749bbadd69c64fdfc84ebd867fcda2534e8b48",
+  "created_at": "2026-12-23T06:29:53Z",
+  "digest": "30bc71a426f3b5291c4a528dd9d3ca8846b0ec43d7e6c7c2112a1353dc9dbd17",
   "title": "Elephant",
   "emoji": "🐘",
   "lines": [

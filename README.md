@@ -15,14 +15,14 @@ keys and kits. Update with `hunkyard update`, or from 1.x with the installer.
 | Pack | Name | Rules | Loads |
 | --- | --- | --- | --- |
 | `accessibility` | ♿ Accessibility | 13 | prompt |
-| `angular` | 🅰️ Change Detector | 18 | edit |
+| `angular` | 🅰️ Change Detector | 18 | edit, prompt |
 | `architecture` | 🏛️ Blueprint | 33 | prompt |
 | `arkts` | 🌸 Harmony | 8 | edit |
 | `comments` | 🤫 Quiet Code | 25 | core, edit, prompt |
 | `conduct` | 🦺 Seatbelt | 21 | core, edit, prompt |
 | `cpp` | ➕ RAII | 9 | edit |
 | `csharp` | #️⃣ Sharp Edges | 9 | edit |
-| `dart` | 🎯 Hot Reload | 18 | edit |
+| `dart` | 🎯 Hot Reload | 18 | edit, prompt |
 | `database` | 🗄️ Vault | 34 | prompt |
 | `delivery` | 🚚 Delivery | 12 | prompt |
 | `design-review` | 📐 Design Review | 11 | prompt |
@@ -33,16 +33,16 @@ keys and kits. Update with `hunkyard update`, or from 1.x with the installer.
 | `issue-management` | 📋 Issue Management | 9 | prompt |
 | `java` | ☕ Bytecode | 11 | edit |
 | `jobs` | 🌙 Night Shift | 24 | prompt |
-| `kotlin` | 🟪 Null Safe | 15 | edit |
+| `kotlin` | 🟪 Null Safe | 15 | edit, prompt |
 | `maintenance` | 🧰 Maintenance | 10 | prompt |
 | `naming` | 🏷️ Namesmith | 23 | edit |
 | `perl` | 🐪 Camel | 8 | edit |
 | `php` | 🐘 Elephant | 9 | edit |
 | `planning` | 🧭 Planning | 12 | prompt |
-| `python` | 🐍 Pythonista | 22 | edit |
+| `python` | 🐍 Pythonista | 22 | edit, prompt |
 | `rails` | 🛤️ Railway | 35 | edit |
-| `react` | ⚛️ Reconciler | 27 | edit |
-| `react-native` | 📱 Native Bridge | 19 | edit |
+| `react` | ⚛️ Reconciler | 27 | edit, prompt |
+| `react-native` | 📱 Native Bridge | 19 | edit, prompt |
 | `reliability` | 🛟 Reliability | 12 | prompt |
 | `reviews` | 🔍 Nitpicker | 25 | core, prompt |
 | `ruby` | 💎 Rubyist | 25 | edit |
@@ -52,9 +52,9 @@ keys and kits. Update with `hunkyard update`, or from 1.x with the installer.
 | `swift` | 🐦 Swiftly | 10 | edit |
 | `teamwork` | 🤝 Teamwork | 12 | prompt |
 | `testing` | 🧪 Lab Rat | 28 | edit, prompt |
-| `tidy` | 📐 OCD | 152 | edit |
+| `tidy` | 📐 OCD | 153 | core, edit |
 | `typescript` | 🔷 Strict Mode | 16 | edit |
-| `vue` | 💚 Reactive | 30 | edit |
+| `vue` | 💚 Reactive | 30 | edit, prompt |
 | `web` | 🌐 First Paint | 12 | edit |
 
 `tidy` covers layout only, with a language-neutral part and parts for Ruby,
@@ -173,10 +173,13 @@ Rules follow Hunkyard's rule-writing convention. The
 behind it.
 
 - One imperative sentence, one behaviour, action first: "Use … when …".
+- Name a thing before pointing at it: no `that key` ahead of the key.
 - Say what to do; a prohibition names its replacement.
+- Say where it stops: new code only, a version, or the case it would break.
 - Checkable in a diff, a test run or the commands that were run.
 - No "always", "never", "must" or hedges; at most 240 characters.
-- An example only when the pattern is easier to show than to say.
+- An example only when the pattern is easier to show than to say, and safe to
+  copy as it stands.
 
 Keep a reference file to about 12 bullets, the most important first, and leave
 out anything a capable agent never gets wrong.

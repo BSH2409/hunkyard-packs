@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "name": "reviews",
-  "version": "0.4.1",
+  "version": "0.5.0",
   "author": "hunkyard",
-  "created_at": "2026-12-16T20:39:47Z",
-  "digest": "f2a44ca0e076d90b342d257994800f08c2dd5c85c2a2b408f4b2ee09c5f3922e",
+  "created_at": "2026-12-23T06:29:53Z",
+  "digest": "9db6496f62adb50c0c47fb4d48144ac0586967dc6d01a417278bc2b4861330bf",
   "title": "Nitpicker",
   "emoji": "🔍",
   "lines": [

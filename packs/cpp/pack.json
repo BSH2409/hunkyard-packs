@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "name": "cpp",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "author": "hunkyard",
-  "created_at": "2026-12-12T00:00:00Z",
-  "digest": "9f1c640de53cc999aa3212b6084c08ce95d22cb9fcb63e320d826964a82d1c03",
+  "created_at": "2026-12-23T06:29:53Z",
+  "digest": "150712271e6680db1c8e0a9af8877f0ad127bf8cb4ad7839b05438a0e010429f",
   "title": "RAII",
   "emoji": "➕",
   "lines": [

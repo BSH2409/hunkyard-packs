@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "name": "angular",
-  "version": "0.1.2",
+  "version": "0.2.0",
   "author": "hunkyard",
-  "created_at": "2026-12-16T20:39:46Z",
-  "digest": "f8330a446f7c06df7a2077650dbf4df8e7c808904aca4c1bb33b670e4eff0b06",
+  "created_at": "2026-12-23T06:29:52Z",
+  "digest": "70b3aaf1d21afd4b9830ff69f8ae6dc4b27f9d3e19218324ba34b8d218120470",
   "title": "Change Detector",
   "emoji": "🅰️",
   "lines": [

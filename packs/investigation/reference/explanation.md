@@ -4,6 +4,6 @@ tier: prompt
 languages: all
 ---
 
-- [anchor-behavior-claims] Cite the implementation location, effective setting, or observed result that supports each material claim when explaining existing behavior.
-- [trace-effective-configuration] Trace the effective value through defaults and overrides for the environment in question when configuration changes behavior.
-- [label-unchecked-paths] Identify applicable branches and runtime conditions that you inferred from code or left unchecked in a system explanation.
+- [anchor-behavior-claims] Cite the file and line, effective setting or observed result behind each claim when explaining how existing code behaves.
+- [trace-effective-configuration] Trace a setting through its defaults and overrides to its effective value in the environment in question.
+- [label-unchecked-paths] Say which parts of an explanation you inferred from the code or did not check.

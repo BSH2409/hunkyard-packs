@@ -4,11 +4,11 @@ tier: prompt
 languages: all
 ---
 
-- [identify-user-problem] Identify who is affected and what fails in their current workflow before selecting a solution for new behavior.
+- [identify-user-problem] State who is affected and what fails for them today before choosing a solution, unless the request already settles the solution.
 - [state-observable-acceptance] Write acceptance criteria as observable outcomes under named conditions.
   prefer: After five minutes offline, reopening the editor restores the latest local draft.
   avoid: Handle offline drafts well.
-- [record-requirement-interpretation] Record the agreed behavior, and the evidence or stakeholder decision that settled it, when a requirement could be read several ways.
-- [name-scope-exclusions] Record adjacent work that could be mistaken for a requirement as out of scope in the plan.
-- [quantify-quality-requirements] Name the metric, target value, and conditions of measurement when a requirement sets a performance or reliability target.
-- [plan-outcome-measurement] Record a feature's product success metric baseline, or its collection plan, before rollout.
+- [record-requirement-interpretation] Record the agreed reading of an ambiguous requirement, and who or what settled it.
+- [name-scope-exclusions] List adjacent work that a reader could assume is included as out of scope.
+- [quantify-quality-requirements] Name the metric, target value and measurement conditions of a performance or reliability requirement.
+- [plan-outcome-measurement] Record the baseline of a product feature's success metric, or how it will be collected, when the request states a product goal.

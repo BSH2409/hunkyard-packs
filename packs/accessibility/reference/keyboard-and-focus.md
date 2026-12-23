@@ -4,8 +4,8 @@ tier: prompt
 languages: all
 ---
 
-- [use-native-controls] Use the native element that provides the role and keyboard behavior an added interaction needs.
+- [use-native-controls] Build a new control from the native element that already has its role and keyboard behavior, such as `button` or `dialog`, instead of a scripted `div`.
 - [preserve-visible-focus] Keep focused controls visibly identifiable and unobscured by sticky or overlay content.
 - [restore-dialog-focus] Return keyboard focus to a closed modal's opener, or to the next logical control if the opener no longer exists.
-- [provide-keyboard-alternative] Provide an equivalent keyboard operation when an action uses dragging or a pointer gesture.
-- [walk-keyboard-workflow] Verify the affected workflow with the keyboard from entry through completion or dismissal when changing a web interaction.
+- [provide-keyboard-alternative] Give each drag or pointer-gesture action an equivalent keyboard operation.
+- [walk-keyboard-workflow] Walk through a changed web interaction with the keyboard from entry to completion or dismissal, or report that you could not.

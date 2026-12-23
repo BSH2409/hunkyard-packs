@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "name": "issue-management",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "author": "hunkyard",
-  "created_at": "2026-12-16T20:39:47Z",
-  "digest": "10470a34bfbdb9177b5ba02d00620e135034d219ebfd4073f7560bdad74bf275",
+  "created_at": "2026-12-23T06:29:53Z",
+  "digest": "60fc9e70aef8e488df56889d3f570c680c002546635fa3df4e13afa9c1ea531c",
   "title": "Issue Management",
   "emoji": "📋"
 }

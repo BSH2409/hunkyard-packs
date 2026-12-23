@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "name": "teamwork",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "author": "hunkyard",
-  "created_at": "2026-12-16T20:39:47Z",
-  "digest": "09a5b7674d1d50472db7fbb3083c7a4d246a51e4b749a34c99a615e72570758a",
+  "created_at": "2026-12-23T06:29:53Z",
+  "digest": "e649b7ac895bdf487348ee8c4485f6007ab9d65a6e161db99080e43d3b9929a7",
   "title": "Teamwork",
   "emoji": "🤝"
 }

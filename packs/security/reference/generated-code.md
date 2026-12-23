@@ -11,7 +11,7 @@ languages: all
   avoid: hand-edit "zod": "^3.20.0" into package.json
 - [strip-example-shortcuts] Replace disabled certificate checks, wildcard CORS origins, wildcard permissions and sample credentials with the project's configured values when adapting code from an example or fixture.
   prefer: requests.get(url, timeout=10)
-  avoid: requests.get(url, verify=False)
+  avoid: requests.get(url, timeout=10, verify=False)
 - [fail-closed-stubs] Make a stubbed authorization, validation or signature check deny or raise until it is implemented instead of returning success.
   prefer: def can_access(user, doc): raise NotImplementedError("authorization")
   avoid: def can_access(user, doc): return True  # TODO
@@ -23,10 +23,10 @@ languages: all
 - [default-debug-off] Read debug, verbose-error and auto-reload switches from configuration that defaults to off in generated entry points and scaffolding.
   prefer: app.run(debug=settings.debug)
   avoid: app.run(debug=True)
-- [bind-loopback-by-default] Bind generated development servers, datastores and admin interfaces to the loopback address unless the task calls for network exposure.
+- [bind-loopback-by-default] Bind generated development servers, datastores and admin interfaces to the loopback address, unless they run in a container or the task calls for network exposure.
   prefer: server.listen(port, "127.0.0.1")
   avoid: server.listen(port, "0.0.0.0")
 - [write-nonfunctional-placeholders] Write a value the user has to supply as a visibly invalid placeholder such as `<API_KEY>` instead of a realistic-looking sample value.
-- [pin-images-and-actions-by-digest] Reference container base images by digest and third-party CI actions by full commit SHA instead of a mutable tag in generated Dockerfiles and workflows.
+- [pin-images-and-actions-by-digest] Pin container base images by digest and third-party CI actions by full commit SHA instead of a mutable tag, looking the value up rather than recalling it.
   prefer: uses: actions/checkout@<full commit SHA>  # v4.2.2
   avoid: uses: actions/checkout@v4

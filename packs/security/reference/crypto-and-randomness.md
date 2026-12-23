@@ -26,11 +26,11 @@ languages: all
 - [reject-unless-verified] Treat every signature or MAC verification outcome other than explicit success as a rejection, including a raised error, a missing signature and an unchecked boolean result.
   prefer: if !ed25519.Verify(publicKey, message, signature) { return ErrInvalidSignature }
   avoid: ed25519.Verify(publicKey, message, signature); process(message)
-- [hmac-for-message-authentication] Authenticate a message with HMAC instead of hashing a secret concatenated with the message.
+- [hmac-for-message-authentication] Authenticate a message with HMAC instead of hashing a secret concatenated with the message, unless an external protocol fixes the scheme.
   prefer: hmac.new(key, message, hashlib.sha256).digest()
   avoid: hashlib.sha256(key + message).digest()
 - [stretch-password-derived-keys] Derive an encryption key from a password with Argon2id, scrypt or PBKDF2 and a random salt stored with the ciphertext instead of a plain hash.
   prefer: key = scrypt(passphrase, salt=salt, n=2**17, r=8, p=1, dklen=32)
   avoid: key = sha256(passphrase).digest()
-- [collision-resistant-digests] Use SHA-256 or a stronger SHA-2, SHA-3 or BLAKE2 digest instead of MD5 or SHA-1 when the digest backs a signature, integrity check or key derivation, unless an external protocol fixes the algorithm.
+- [collision-resistant-digests] Use SHA-256 or stronger instead of MD5 or SHA-1 for a digest that has to resist tampering, such as in a signature, unless an external protocol fixes the algorithm.
 - [keys-apart-from-ciphertext] Keep encryption keys in a key management service or secret store with separate access control instead of in the database, bucket or repository that holds the ciphertext.
