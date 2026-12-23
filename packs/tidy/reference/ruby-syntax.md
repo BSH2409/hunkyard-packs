@@ -4,33 +4,33 @@ tier: edit
 languages: ruby
 ---
 
-- [expand-method-definitions] Write Ruby method definitions with a header and closing `end` on separate lines, placing any body between them on its own lines.
-- [use-consistent-ruby-hash-syntax] Use labels when all keys can be written as symbol labels and rockets for every key otherwise in a Ruby hash literal.
+- [expand-method-definitions] Write a Ruby method with its header, body and `end` on separate lines instead of as a one-line method.
+- [use-consistent-ruby-hash-syntax] Write every key of a Ruby hash literal as `key:` when all are plain symbols, and every key with `=>` otherwise.
   prefer: { :size => 2, 'mode' => 4 }
   avoid: { size: 2, 'mode' => 4 }
-- [use-ruby-word-arrays] Write a Ruby array of only unescaped, uninterpolated words as a `%w` literal.
+- [use-ruby-word-arrays] Write a Ruby array of plain words as a `%w` literal.
   prefer: %w[small large]
   avoid: ['small', 'large']
-- [use-ruby-symbol-arrays] Write a Ruby array of only symbols written as bare words as a `%i` literal.
+- [use-ruby-symbol-arrays] Write a Ruby array of plain symbols as a `%i` literal.
   prefer: %i[small large]
   avoid: [:small, :large]
-- [group-ruby-decimal-digits] Put underscores between groups of three digits counted from the right when a decimal integer literal has five or more digits.
+- [group-ruby-decimal-digits] Put underscores between groups of three digits in a Ruby integer of five or more digits, except in ports, codes and other identifiers.
   prefer: 120_000
   avoid: 120000
-- [parenthesize-ruby-def-parameters] Wrap the parameter list in parentheses when a Ruby method takes parameters.
-  prefer: def resize(width)
-  avoid: def resize width
-- [omit-empty-ruby-def-parentheses] Omit the empty parameter parentheses when a Ruby method declares no parameters.
-  prefer: def reset
-  avoid: def reset()
-- [parenthesize-ruby-call-arguments] Put the arguments inside parentheses except in established command-style or DSL forms in ordinary Ruby calls that take arguments.
+- [parenthesize-ruby-call-arguments] Put the arguments of a Ruby call in parentheses, except in DSL and command-style calls such as `require`, `raise` and `puts`.
   prefer: box.resize(width)
   avoid: box.resize width
-- [omit-empty-ruby-call-parentheses] Omit the empty call parentheses in a named Ruby call with an explicit receiver and no arguments.
+- [expand-ruby-nested-ternaries] Write a Ruby conditional with more than two outcomes as `if…elsif…else` instead of a nested ternary.
+- [parenthesize-ruby-def-parameters] Wrap a Ruby method's parameter list in parentheses.
+  prefer: def resize(width)
+  avoid: def resize width
+- [omit-empty-ruby-def-parentheses] Omit the parentheses of a Ruby method that takes no parameters.
+  prefer: def reset
+  avoid: def reset()
+- [omit-empty-ruby-call-parentheses] Omit the empty parentheses of a Ruby call that has an explicit receiver and no arguments.
   prefer: box.reset
   avoid: box.reset()
-- [choose-ruby-block-delimiters] Use braces for single-line bodies and `do…end` for multiline bodies outside DSLs with an established form for Ruby blocks whose binding stays the same with either delimiter.
+- [choose-ruby-block-delimiters] Use braces for single-line Ruby blocks and `do…end` for multiline ones, except in DSLs with their own form.
   prefer: items.each { |item| emit(item) }
   avoid: items.each do |item| emit(item) end
-- [limit-ruby-modifier-conditionals] Reserve modifier `if` and `unless` for a single statement and condition that fit together on one line in new Ruby conditionals.
-- [expand-ruby-nested-ternaries] Write the outer branch as a multiline `if…else…end` when drafting a Ruby conditional whose ternary branch would contain another ternary.
+- [limit-ruby-modifier-conditionals] Use modifier `if` and `unless` only for a single statement that fits on one line with its condition.

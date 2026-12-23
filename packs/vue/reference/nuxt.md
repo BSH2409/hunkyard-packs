@@ -11,7 +11,7 @@ tier: prompt
 - [validate-server-route-input] Read Nitro route input with validating readers instead of raw `readBody` or `getQuery`.
   prefer: await readValidatedBody(event, bidSchema.parse)
   avoid: await readBody(event)
-- [forward-cookies-on-ssr-fetch] Forward the incoming request's cookies with `useRequestFetch` when a server-side fetch needs the user's session.
+- [forward-cookies-on-ssr-fetch] Use `useFetch` with a relative URL, or `useRequestFetch`, instead of `$fetch` for a server-rendered request that needs the user's cookies.
 - [use-middleware-route-args] Use the `to` and `from` arguments instead of calling `useRoute()` in Nuxt route middleware.
-- [keep-server-middleware-passive] Keep Nitro server middleware to setting `event.context` and headers without returning a response.
-- [keep-page-meta-static] Pass only static values to `definePageMeta`.
+- [keep-server-middleware-passive] Keep Nitro server middleware to setting `event.context` and headers or throwing an error, without returning a response.
+- [keep-page-meta-static] Pass `definePageMeta` only values that do not refer to component state, because the compiler hoists it out of the component.

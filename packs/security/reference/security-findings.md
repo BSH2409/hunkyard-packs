@@ -9,4 +9,4 @@ languages: all
   prefer: Any signed-in user can POST /exports with path=../../x; export_file() joins it unchecked into open().
   avoid: Possible path traversal in export_file().
 - [label-unconfirmed-findings] Label a security finding whose path you could not trace end to end as unconfirmed and name the link you could not verify.
-- [rate-severity-by-exploitability] Rate a security finding's severity from who can reach it, the privileges and interaction it needs and what it exposes, instead of from the vulnerability class.
+- [rate-severity-by-exploitability] Rate a finding's severity from who can reach it, the privileges and interaction it needs and what it exposes or disrupts, instead of from the vulnerability class.

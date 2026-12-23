@@ -4,13 +4,13 @@ tier: prompt
 languages: all
 ---
 
-- [publish-after-commit] Delay a job's visibility to workers until the open transaction holding its data commits.
-- [durable-enqueue] Record the enqueue intent in the same transaction as the change when a committed change requires a job to run.
-- [job-record-ids] Pass stable IDs for records whose current state the worker needs to read at execution time.
+- [publish-after-commit] Make a job visible to workers only after the transaction holding its data commits.
+- [durable-enqueue] Record the enqueue in the same transaction as the change when the job has to run for every committed change.
+- [job-record-ids] Pass a record's ID instead of its contents to a job that needs the record's current state.
   prefer: enqueue(RefreshInvoice, invoice.id)
   avoid: enqueue(RefreshInvoice, invoiceSnapshot)
-- [compatible-job-payload] Keep workers able to read those payloads until the old deliveries can no longer run when old job payloads can remain queued during a deployment.
-  prefer: read legacy IDs and new versioned jobs
-  avoid: assume every queued job has the new shape
-- [persist-publish-ack] Mark a relayed durable enqueue intent dispatched only after the broker acknowledges publication.
-- [ack-durable-result] Acknowledge a consumed job only after its required effects or terminal disposition are durable.
+- [compatible-job-payload] Keep workers able to read the job payloads that earlier releases queued until none can still be delivered.
+  prefer: invoice_id = args.get("invoice_id") or args["invoice"]["id"]
+  avoid: invoice_id = args["invoice_id"]
+- [persist-publish-ack] Mark an outbox entry as sent only after the broker acknowledges it.
+- [ack-durable-result] Acknowledge a job only after its effects, or its final failure, are stored durably.

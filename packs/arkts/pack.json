@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "name": "arkts",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "author": "hunkyard",
-  "created_at": "2026-12-16T20:39:46Z",
-  "digest": "9d24c25d11be04a6888c5edf9d35960a7f7b0f9a63092f668bf79934e4ccf610",
+  "created_at": "2026-12-23T06:29:52Z",
+  "digest": "d7b54c9366487265c149b9186d518814fe9c0fa130e6c4bd33e29e139666802c",
   "title": "Harmony",
   "emoji": "🌸",
   "lines": [

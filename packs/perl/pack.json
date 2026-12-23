@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "name": "perl",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "author": "hunkyard",
-  "created_at": "2026-12-13T20:08:46Z",
-  "digest": "445d48fec263ce4e7187c1ebe632c45b45f493f018f11a1743c3627c36973ed8",
+  "created_at": "2026-12-23T06:29:53Z",
+  "digest": "049c127c45f31c3031774f9cbe7dc8b173c7d4d2cc7942fd8341f303313a30a3",
   "title": "Camel",
   "emoji": "🐪",
   "lines": [

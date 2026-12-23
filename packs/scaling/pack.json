@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "name": "scaling",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "author": "hunkyard",
-  "created_at": "2026-12-16T20:39:47Z",
-  "digest": "df191515d02b9b75feb3df9eab7f52a8b873b71bb758865150e925a56f2feb0f",
+  "created_at": "2026-12-23T06:29:53Z",
+  "digest": "1b59b8b3c2320ebdb7773f8ba4cabbf68f31e1536be228cd4a8e0d32c68e558c",
   "title": "Headroom",
   "emoji": "📈",
   "lines": [

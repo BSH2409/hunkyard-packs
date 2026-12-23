@@ -5,12 +5,14 @@ languages: typescript, javascript
 ---
 
 - [break-wrapped-chains] Start each chained call of a wrapped method chain on its own line with a leading dot or optional-chain operator.
-- [wrap-renamed-bindings] Put one binding on each line when object destructuring contains multiple renamed bindings.
-- [expand-jsx-props] Put each prop on its own line when a JSX opening tag has multiple props with object or function expressions.
+- [wrap-renamed-bindings] Put one binding on each line when an object destructuring renames several bindings.
 - [stack-jsx-siblings] Place sibling JSX elements that have props or children of their own on separate lines, without changing rendered whitespace.
-- [wrap-template-interpolations] Break the expression inside `${…}` so the literal text stays unchanged when a template interpolation wraps.
-- [brace-js-control-bodies] Enclose the body of new JavaScript or TypeScript `if` statements and loops in braces, even when it has one statement.
-- [attach-js-continuation-keywords] Put `else`, `catch` and `finally` on the same line as the preceding closing brace in JavaScript and TypeScript blocks.
+- [wrap-template-interpolations] Break a long template literal inside a long `${…}` expression, so that the text it produces stays the same.
+- [brace-js-control-bodies] Put braces around the body of each new JavaScript or TypeScript `if` statement and loop, even for one statement.
+- [stack-prettier-object-properties] Start the first property of an object on the line below its opening brace when you want Prettier to keep the object expanded.
+- [stack-prettier-table-fields] Write a JavaScript or TypeScript test table as multiline objects when its rows do not fit on one line.
+- [expand-jsx-props] Put each prop on its own line when a JSX opening tag has several props with object or function expressions.
+- [attach-js-continuation-keywords] Put `else`, `catch` and `finally` on the line of the preceding closing brace in JavaScript and TypeScript.
 - [space-js-object-braces] Leave one space inside each brace of a nonempty single-line JavaScript or TypeScript object literal.
   prefer: { width: 2 }
   avoid: {width: 2}
@@ -18,5 +20,3 @@ languages: typescript, javascript
   prefer: [2, 4]
   avoid: [ 2, 4 ]
 - [keep-js-return-expression-attached] Keep the first token of a wrapped JavaScript or TypeScript return expression on the same line as `return`.
-- [stack-prettier-object-properties] Put the first property of a JavaScript or TypeScript object that Prettier lays out vertically on the line below the opening brace.
-- [stack-prettier-table-fields] Use multiline object rows for cases with long or uneven fields when designing a JavaScript or TypeScript test table under Prettier.

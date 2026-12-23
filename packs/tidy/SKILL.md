@@ -9,6 +9,7 @@ Bring visible order to code you write or change. Leave untouched files alone.
 
 ## References
 
+- [core](reference/core.md)
 - [general](reference/general.md)
 - [go-layout](reference/go-layout.md)
 - [go-literals](reference/go-literals.md)

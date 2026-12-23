@@ -5,11 +5,10 @@ languages: all
 paths: *.vue, **/*.vue
 ---
 
-- [use-script-setup] Write new single-file components with script setup in TypeScript and the Composition API.
-- [preserve-reactivity-on-destructure] Destructure reactive objects with `toRefs` and Pinia stores with `storeToRefs`.
+- [use-script-setup] Write new single-file components with `<script setup lang="ts">` and the Composition API, unless the project uses another style.
+- [preserve-reactivity-on-destructure] Destructure reactive objects with `toRefs` and a Pinia store's state with `storeToRefs`, taking actions directly from the store.
   prefer: const { total } = storeToRefs(cart)
   avoid: const { total } = cart
-- [keep-computed-pure] Keep computed getters free of side effects, async work, and DOM access.
 - [watch-property-getters] Watch a reactive property through a getter instead of passing the whole reactive object.
   prefer: watch(() => route.params.id, loadAuction)
   avoid: watch(route, loadAuction)
@@ -19,6 +18,7 @@ paths: *.vue, **/*.vue
 - [separate-v-if-from-v-for] Put `v-if` and `v-for` on different elements, or iterate over a filtered computed list.
   prefer: v-for="auction in openAuctions"
   avoid: v-for="auction in auctions" v-if="auction.isOpen"
-- [type-props-and-emits] Declare props and emits with type-based `defineProps<Props>()` and `defineEmits<Events>()`.
-- [clean-up-on-unmount] Remove the timers, listeners, and subscriptions a component creates in `onUnmounted`.
+- [type-props-and-emits] Declare props and emits in TypeScript components with `defineProps<Props>()` and `defineEmits<Events>()`.
+- [clean-up-on-unmount] Use `onUnmounted` to remove the timers, listeners and subscriptions a component creates.
 - [read-dom-after-next-tick] Await `nextTick()` before reading or measuring the DOM after changing state.
+- [keep-computed-pure] Keep computed getters free of side effects, async work, and DOM access.

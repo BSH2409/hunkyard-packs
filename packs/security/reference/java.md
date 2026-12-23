@@ -7,14 +7,11 @@ languages: java
 - [java-spring-authorize-catch-all] List specific `requestMatchers` before broader ones in `authorizeHttpRequests` and end with `anyRequest().authenticated()` or `anyRequest().denyAll()`, so that the first matching rule is the intended one.
   prefer: .requestMatchers("/api/admin/**").hasRole("ADMIN").anyRequest().authenticated()
   avoid: .requestMatchers("/api/**").permitAll().requestMatchers("/api/admin/**").hasRole("ADMIN")
-- [java-spring-keep-csrf-enabled] Keep Spring Security's CSRF protection enabled on a `SecurityFilterChain` unless every request on that chain authenticates with an `Authorization` header instead of a cookie.
-  prefer: http.csrf(csrf -> csrf.ignoringRequestMatchers("/webhooks/**"))
+- [java-spring-keep-csrf-enabled] Keep Spring Security's CSRF protection on for a `SecurityFilterChain`, unless every request on it authenticates with a bearer token instead of a cookie or HTTP Basic.
+  prefer: http.formLogin(withDefaults()).csrf(withDefaults())
   avoid: http.formLogin(withDefaults()).csrf(csrf -> csrf.disable())
 - [java-enable-method-security] Add `@EnableMethodSecurity` to a `@Configuration` class when relying on `@PreAuthorize` or `@PostAuthorize`, so the annotations are enforced.
 - [java-method-security-through-proxy] Call a `@PreAuthorize` method through another bean instead of from the same class, so that the security proxy runs the check.
-- [java-actuator-named-endpoints] List Spring Boot Actuator endpoints by name in `management.endpoints.web.exposure.include` instead of `*`.
-  prefer: management.endpoints.web.exposure.include=health,info,prometheus
-  avoid: management.endpoints.web.exposure.include=*
 - [java-bind-request-records] Bind `@ModelAttribute` and `@RequestBody` parameters to a record or request class holding only client-settable fields instead of to a JPA entity.
   prefer: update(@PathVariable long id, @Valid @RequestBody ProfileUpdate body)
   avoid: update(@RequestBody User user) { return ok(users.save(user)); }
@@ -30,9 +27,9 @@ languages: java
 - [java-cipher-full-transformation] Name the algorithm, mode and padding in `Cipher.getInstance` instead of passing a bare algorithm name whose mode the provider chooses.
   prefer: Cipher.getInstance("AES/GCM/NoPadding")
   avoid: Cipher.getInstance("AES")
-- [java-securerandom-tokens] Generate tokens, reset codes, salts and IVs with `SecureRandom` instead of `java.util.Random`, `ThreadLocalRandom` or `Math.random`.
-  prefer: secureRandom.nextBytes(tokenBytes)
-  avoid: Long.toHexString(ThreadLocalRandom.current().nextLong())
 - [java-path-startswith-containment] Check an input-derived path with `base.resolve(name).normalize()` and `Path.startsWith(base)` on an absolute base instead of `String.startsWith` on path text.
   prefer: Path target = base.resolve(name).normalize(); if (!target.startsWith(base)) throw new SecurityException(name);
   avoid: if (new File(baseDir, name).getAbsolutePath().startsWith(baseDir)) { ... }
+- [java-securerandom-tokens] Generate tokens, reset codes, salts and IVs with `SecureRandom` instead of `java.util.Random`, `ThreadLocalRandom` or `Math.random`.
+  prefer: secureRandom.nextBytes(tokenBytes)
+  avoid: Long.toHexString(ThreadLocalRandom.current().nextLong())

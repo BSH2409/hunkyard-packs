@@ -13,15 +13,12 @@ languages: typescript, javascript
 - [js-escape-json-in-script] Escape `<` as `\u003c` in `JSON.stringify` output when embedding server data in an inline `<script>` element.
   prefer: JSON.stringify(state).replace(/</g, "\\u003c")
   avoid: `<script>window.__STATE__ = ${JSON.stringify(state)}</script>`
-- [js-crypto-random] Generate tokens, access-granting IDs, codes and nonces with `crypto.randomBytes`, `crypto.randomUUID`, `crypto.randomInt` or `crypto.getRandomValues` instead of `Math.random` or `Date.now`.
-  prefer: const resetToken = crypto.randomBytes(32).toString("base64url")
-  avoid: const resetToken = Math.random().toString(36).slice(2)
-- [js-parse-url-before-host-check] Parse an untrusted URL with `new URL` and compare its `origin` or `hostname` with an allowlist by equality instead of matching the string with a regex, `startsWith`, `includes` or `endsWith`.
+- [js-parse-url-before-host-check] Parse an untrusted URL with `new URL` and compare its `origin` with an allowlist by equality instead of matching the string with a regex, `startsWith` or `includes`.
   prefer: allowedOrigins.has(new URL(returnTo, appOrigin).origin)
   avoid: returnTo.startsWith(appOrigin)
-- [js-check-navigation-scheme] Check that `new URL(value, location.href).protocol` is `http:` or `https:` before assigning an untrusted value to `location`, an `href` or `src`, or `window.open`.
-  prefer: if (["http:", "https:"].includes(new URL(link, location.href).protocol)) location.assign(link)
-  avoid: location.href = params.get("next")
+- [js-check-navigation-scheme] Allow only expected schemes, such as `http:`, `https:` and `mailto:`, when assigning an untrusted value to `location`, an `href` or `src`, or `window.open`.
+  prefer: if (ALLOWED_SCHEMES.has(new URL(link, location.href).protocol)) anchor.href = link
+  avoid: anchor.href = link
 - [js-postmessage-origin] Compare `event.origin` with the expected origin by equality at the top of a `message` listener before using `event.data`.
   prefer: if (event.origin !== trustedOrigin) return
   avoid: window.addEventListener("message", (event) => applySettings(event.data))
@@ -40,3 +37,6 @@ languages: typescript, javascript
 - [js-express-trust-proxy-hops] Set Express `trust proxy` to the number of proxy hops or the proxies' addresses instead of `true` when the app reads `req.ip`, `req.protocol` or `req.hostname` behind a reverse proxy.
   prefer: app.set("trust proxy", 1)
   avoid: app.set("trust proxy", true)
+- [js-crypto-random] Generate tokens, access-granting IDs, codes and nonces with `crypto.randomBytes`, `crypto.randomUUID`, `crypto.randomInt` or `crypto.getRandomValues` instead of `Math.random` or `Date.now`.
+  prefer: const resetToken = crypto.randomBytes(32).toString("base64url")
+  avoid: const resetToken = Math.random().toString(36).slice(2)

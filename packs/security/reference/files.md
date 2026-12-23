@@ -8,10 +8,10 @@ languages: all
   prefer: resolved = realpath(join(base, name)); require commonpath([base, resolved]) == base
   avoid: open(join(base, name)) after stripping ".." from name
 - [generate-stored-file-names] Name a stored file with a server-generated identifier and keep the client-supplied filename only as metadata.
-  prefer: path = uploads / f"{uuid4()}.pdf"; record.original_name = upload.filename
+  prefer: path = uploads / str(uuid4()); record.original_name = upload.filename
   avoid: path = uploads / upload.filename
-- [contain-archive-entries] Write only regular files and directories whose resolved destination stays under the extraction directory when extracting an archive the application did not create.
-  prefer: reject the entry when it is a link or resolve(dest / entry.name) is outside dest
+- [contain-archive-entries] Extract an archive the application did not create only after checking that each entry's resolved path, and a link's target, stays inside the extraction directory.
+  prefer: reject the entry when resolve(dest / entry.name) or its link target is outside dest
   avoid: write to join(dest, entry.name) for every entry
 - [cap-decompressed-output] Count bytes while decompressing untrusted input and stop at a configured total size and entry count instead of trusting the sizes the archive declares.
   prefer: copy each entry through a reader capped at the remaining byte budget
@@ -25,9 +25,9 @@ languages: all
 - [create-exclusively] Open with the exclusive-create flag when creating a lock file, PID file, generated credential or other file that is not meant to replace or follow an existing one.
   prefer: open(path, "x")
   avoid: if not os.path.exists(path): open(path, "w")
-- [set-file-mode-at-creation] Pass a restrictive mode in the call that creates a file holding secrets or private data instead of creating it with default permissions and changing them afterwards.
+- [set-file-mode-at-creation] Pass a restrictive mode in the call that creates a file with secrets or private data instead of changing the permissions afterwards.
   prefer: fd = os.open(path, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600)
   avoid: open(path, "w").write(secret); os.chmod(path, 0o600)
-- [replace-files-by-rename] Write a replacement to a temporary file in the same directory and rename it over the target instead of rewriting in place a file that other processes read.
+- [replace-files-by-rename] Replace a file that other processes read whole by writing a temporary file in the same directory and renaming it over the target, instead of rewriting it in place.
   prefer: write the new content to a temp file beside the target, then os.replace(tmp, target)
   avoid: open(target, "w").write(new_content)

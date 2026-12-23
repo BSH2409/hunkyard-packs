@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "name": "swift",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "author": "hunkyard",
-  "created_at": "2026-12-12T00:00:00Z",
-  "digest": "0fcc19b78b9dca39ad6c4d5531176388e8df94a8d6f53aeb795e1d5702eca632",
+  "created_at": "2026-12-23T06:29:53Z",
+  "digest": "d2b0e6b595e6db2a2a3b4194c56936579bc33e6f41dc63c8649b5e7815a6be0c",
   "title": "Swiftly",
   "emoji": "🐦",
   "lines": [

@@ -4,7 +4,7 @@ tier: edit
 languages: kotlin
 ---
 
-- [replace-non-null-assertions] Replace `!!` with a safe call, an elvis fallback, or `requireNotNull` and `checkNotNull` with a message.
+- [replace-non-null-assertions] Use a safe call, an elvis fallback, or `requireNotNull` with a message instead of `!!` in the code you write.
   prefer: val user = requireNotNull(cache[id]) { "user $id is not cached" }
   avoid: val user = cache[id]!!
 - [expose-read-only-collections] Expose read-only `List`, `Map`, and `Set` types from public APIs and keep mutable collections private.

@@ -10,5 +10,5 @@ tier: prompt
   prefer: href={hasAllowedScheme(profile.website) ? profile.website : undefined}
   avoid: href={profile.website}
 - [keep-session-tokens-in-cookies] Store session tokens in `httpOnly` secure cookies instead of `localStorage` or `sessionStorage`.
-- [authorize-server-actions] Authenticate the caller and authorize access to the specific record it changes in a Server Action.
+- [authorize-server-actions] Authenticate the caller inside each Server Action that reads or changes private data, and check that they may access that record.
 - [publish-only-public-env] Expose a value through a client-visible environment prefix such as `NEXT_PUBLIC_` only when every visitor may read it.

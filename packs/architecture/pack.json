@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "name": "architecture",
-  "version": "0.3.1",
+  "version": "0.4.0",
   "author": "hunkyard",
-  "created_at": "2026-12-16T20:39:46Z",
-  "digest": "0e1e9492458a723a0b5b1564d1103a82a0636d49486a5752df3d1ecdfe91e050",
+  "created_at": "2026-12-23T06:29:52Z",
+  "digest": "dfa9649f35cfbd139ef83db9fa0f9a8fb81f2d3ff3815d0ae71395a766fe377d",
   "title": "Blueprint",
   "emoji": "🏛️",
   "lines": [

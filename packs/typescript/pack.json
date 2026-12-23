@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "name": "typescript",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "author": "hunkyard",
-  "created_at": "2026-12-16T20:39:47Z",
-  "digest": "cce0e9baf5bca9f2e991533da97742e14e6b1bd2e5b9bfb4771be279b1df1532",
+  "created_at": "2026-12-23T06:29:53Z",
+  "digest": "cea277dbcf65877843bbd16bc19f041f3e5df461b2691edea7168812d8514089",
   "title": "Strict Mode",
   "emoji": "🔷",
   "lines": [

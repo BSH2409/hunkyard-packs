@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "name": "tidy",
-  "version": "0.2.1",
+  "version": "0.3.0",
   "author": "hunkyard",
-  "created_at": "2026-12-16T20:39:47Z",
-  "digest": "466ed980b17922b1776c6d48700843843fd5c4d356b23d7c1cc6501b942ca853",
+  "created_at": "2026-12-23T06:29:53Z",
+  "digest": "837e8cbf287804ea10d40c2f1ed9ff82a22005a299f142e151e07d9b7b49ec1a",
   "title": "OCD",
   "emoji": "📐",
   "lines": [

@@ -30,4 +30,5 @@ Put authorization, input handling, cryptography, concurrency, secrets, infrastru
 - [ruby](reference/ruby.md)
 - [security-findings](reference/security-findings.md)
 - [security-review](reference/security-review.md)
+- [spring-config](reference/spring-config.md)
 - [trust-boundaries](reference/trust-boundaries.md)

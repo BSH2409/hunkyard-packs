@@ -10,5 +10,5 @@ languages: all
 - [externalize-instance-state] Keep session and upload state in a shared store instead of local memory or disk on horizontally scaled instances.
   prefer: session stored in the shared session store
   avoid: session held in the instance's memory
-- [check-shared-dependency-capacity] Check that the caches, databases, and rate-limited APIs a tier shares can absorb the added connections and requests when raising its maximum instance count.
-- [spread-hot-keys] Measure the load of a key or tenant that can draw a disproportionate share of traffic, and spread or cache it before it saturates one partition or instance.
+- [check-shared-dependency-capacity] Check that the caches, databases and rate-limited APIs a tier shares can absorb the added load before raising its maximum instance count.
+- [spread-hot-keys] Plan for a key or tenant that draws a disproportionate share of traffic by caching it or spreading it across partitions.

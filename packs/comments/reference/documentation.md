@@ -15,7 +15,7 @@ paths: *.md, **/*.md, docs/**
 - [document-observable-side-effects] Document public-call side effects that the operation name and signature leave unclear.
   prefer: Rebuild the report and replace the cached copy.
   avoid: Rebuild the report.
-- [document-meaningful-returns] Document when each returned value occurs when a return type allows multiple outcomes.
+- [document-meaningful-returns] Document what each possible return value means, such as when a lookup returns null.
   prefer: Return null when no report exists.
   avoid: Return a nullable report.
 - [document-recoverable-failures] Document public-call failures that callers can distinguish and recover from.

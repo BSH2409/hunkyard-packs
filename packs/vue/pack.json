@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "name": "vue",
-  "version": "0.1.2",
+  "version": "0.2.0",
   "author": "hunkyard",
-  "created_at": "2026-12-16T20:39:47Z",
-  "digest": "2a494c45cbd3e355e14f086c21545fbca7cc56dcbabf744f43fb5ecd84dc13cf",
+  "created_at": "2026-12-23T06:29:53Z",
+  "digest": "5ac5e23a84075ef3f03a1fb3e8d0858719468559f7c7ece055e3c1734639f227",
   "title": "Reactive",
   "emoji": "💚",
   "lines": [

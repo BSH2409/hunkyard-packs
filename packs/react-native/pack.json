@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "name": "react-native",
-  "version": "0.1.2",
+  "version": "0.2.0",
   "author": "hunkyard",
-  "created_at": "2026-12-16T20:39:47Z",
-  "digest": "967f3b588ddb6f225763f56c6531446a29f57f0fa1ac414366ccb391acd6d02b",
+  "created_at": "2026-12-23T06:29:53Z",
+  "digest": "617cde970e733896d9258fe1cc3f7e0bc6c52ff51e383288f2ff0599e1732543",
   "title": "Native Bridge",
   "emoji": "📱",
   "lines": [

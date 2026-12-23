@@ -5,12 +5,12 @@ languages: typescript, javascript
 paths: *.ios.tsx, **/*.ios.tsx, *.ios.jsx, **/*.ios.jsx, *.android.tsx, **/*.android.tsx, *.android.jsx, **/*.android.jsx, *.native.tsx, **/*.native.tsx, *.native.jsx, **/*.native.jsx
 ---
 
-- [virtualize-long-lists] Render long or unbounded lists with `FlatList`, `SectionList`, or `FlashList` instead of mapping an array inside a `ScrollView` in React Native.
-  prefer: <FlatList data={orders} keyExtractor={(order) => order.id} renderItem={renderOrder} />
-  avoid: <ScrollView>{orders.map(renderOrder)}</ScrollView>
-- [define-styles-at-module-scope] Define React Native styles with `StyleSheet.create` at module scope instead of building style objects inline during render.
-- [use-theme-tokens] Read colors, spacing, and font sizes from the shared theme instead of writing raw values in components.
-- [respect-safe-areas] Lay out around notches and system bars with safe-area insets instead of fixed offsets.
+- [use-theme-tokens] Read colors, spacing and font sizes from the project's theme, when it has one, instead of writing raw values in components.
 - [split-substantial-platform-code] Put substantial platform differences in `.ios.tsx` and `.android.tsx` files and keep `Platform.select` for small ones.
-- [animate-on-ui-thread] Run React Native animations on the UI thread with Reanimated or `useNativeDriver: true`.
-- [render-every-fetch-state] Render explicit loading, error, and empty states for each screen that fetches data.
+- [virtualize-long-lists] Render long or unbounded lists with `FlatList`, `SectionList`, or `FlashList` instead of mapping an array inside a `ScrollView` in React Native.
+  prefer: <FlatList data={orders} keyExtractor={(order) => order.id} renderItem={({ item }) => <OrderRow order={item} />} />
+  avoid: <ScrollView>{orders.map((order) => <OrderRow key={order.id} order={order} />)}</ScrollView>
+- [define-styles-at-module-scope] Define static React Native styles with `StyleSheet.create` at module scope, and keep only values computed at runtime inline.
+- [respect-safe-areas] Lay out around notches and system bars with safe-area insets instead of fixed offsets.
+- [animate-on-ui-thread] Animate `transform` and `opacity` with `useNativeDriver: true`, and other properties with Reanimated when the project uses it.
+- [render-every-fetch-state] Render loading, error and empty states in each new screen that fetches data.
