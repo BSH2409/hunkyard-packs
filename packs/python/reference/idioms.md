@@ -28,6 +28,3 @@ languages: python
 - [fail-fast-on-missing-env-vars] Read a required environment variable with `os.environ["NAME"]` at startup instead of `os.getenv` with a silent fallback.
   prefer: API_KEY = os.environ["API_KEY"]
   avoid: API_KEY = os.getenv("API_KEY", "")
-- [catch-named-exceptions] Catch named exception classes instead of using a bare `except` or catching `BaseException`.
-  prefer: except (ValueError, KeyError):
-  avoid: except:

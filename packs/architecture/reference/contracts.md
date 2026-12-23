@@ -22,7 +22,4 @@ languages: all
 - [bound-list-contract] Give a new list endpoint that can return an unbounded collection a finite default and maximum page size.
   prefer: pageSize defaults to 25 and caps at 100
   avoid: Omitting pageSize returns all rows
-- [safe-http-reads] Keep GET and HEAD handlers free of state changes.
-  prefer: POST /invoices/42/send
-  avoid: GET /invoices/42/send
 - [idempotent-put-delete] Implement PUT and DELETE so that repeating the same request leaves the resource in the same state.

@@ -17,5 +17,3 @@ paths: *.tsx, **/*.tsx, *.jsx, **/*.jsx, **/hooks/*.ts, **/hooks/**/*.ts, **/hoo
 - [memoize-with-reason] Add `useMemo` or `useCallback` only for a value given to a memoized child, a context provider or another hook's dependencies, or measured as expensive.
 - [keep-refs-out-of-render] Read and write `ref.current` in effects and event handlers instead of during render, except to create its value once.
 - [subscribe-with-sync-external-store] Subscribe to state held outside React with `useSyncExternalStore` instead of copying it into state from an effect.
-- [call-hooks-unconditionally] Call hooks other than `use` at the top level of a component or custom hook, before any early return, loop or condition.
-- [list-every-effect-dependency] Include every reactive value an effect, memoized value, or memoized callback reads in its dependency array.

@@ -12,4 +12,3 @@ languages: kotlin
   prefer: class Repository(private val ioDispatcher: CoroutineDispatcher)
   avoid: class Repository { suspend fun load() = withContext(Dispatchers.IO) { … } }
 - [test-coroutines-with-run-test] Test suspending code with `runTest` and a test dispatcher instead of `runBlocking` with real delays.
-- [launch-in-owned-scopes] Launch coroutines in a lifecycle-owned or structured scope such as `viewModelScope` or `coroutineScope` instead of `GlobalScope`.

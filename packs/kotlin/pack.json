@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "name": "kotlin",
-  "version": "0.2.0",
+  "version": "1.0.0",
   "author": "hunkyard",
-  "created_at": "2026-12-23T06:29:53Z",
-  "digest": "aa0bf6c8c9bb90bcb915c587fcc9a29341e2b792218b50088971ad3347622f06",
+  "created_at": "2026-12-23T06:41:54Z",
+  "digest": "78665eb6e39e5908dc779c14a5074252de224c05f8a2f30d15a1e87db74de067",
   "title": "Null Safe",
   "emoji": "🟪",
   "lines": [

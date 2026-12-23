@@ -12,9 +12,5 @@ languages: all
 - [align-declaration-values] Align the initial values of consecutive constant or variable declarations that serve one purpose in one column when the language's formatter and style preserve manual padding.
 - [align-literal-values] Align the starts of the values of related entries in a multiline object, hash or map when the language's formatter and style keep manual padding.
 - [align-trailing-comments] Line up the comment markers when adjacent lines have trailing comments and the language's formatter and style preserve manual padding.
-- [single-final-newline] End source files with exactly one newline unless doing so would change a whitespace-sensitive literal or data section.
 - [keep-block-edges-tight] Start and end a nonempty block without blank lines next to its delimiters.
-- [match-local-quotes] Match the surrounding quote style unless that would add escapes or change the string when writing an ordinary string literal.
-  prefer: label('cedar', 'spruce')
-  avoid: label('cedar', "spruce")
 - [close-wrapped-sequences] Put the closing delimiter of a wrapped collection, call or signature on its own line at the opening line's indentation when the first item starts on a new line.

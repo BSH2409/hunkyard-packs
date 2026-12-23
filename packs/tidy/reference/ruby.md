@@ -17,6 +17,3 @@ languages: ruby
 - [space-ruby-hash-braces] Leave one space just inside each brace of a nonempty single-line Ruby hash.
   prefer: { size: 2 }
   avoid: {size: 2}
-- [tight-ruby-array-brackets] Put a single-line Ruby array literal's elements next to the brackets without padding.
-  prefer: [2, 4]
-  avoid: [ 2, 4 ]

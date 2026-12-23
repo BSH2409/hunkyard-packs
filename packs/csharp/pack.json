@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "name": "csharp",
-  "version": "0.2.0",
+  "version": "1.0.0",
   "author": "hunkyard",
-  "created_at": "2026-12-23T06:29:53Z",
-  "digest": "4f17f7c3c4cf5733b6c7e3eafdf0122449014e9248d9e4a014f46863237479ff",
+  "created_at": "2026-12-23T06:41:50Z",
+  "digest": "93b3d39de8ed51376e4e1cf14dcdf50688e75bd785595dceaddc11a79049f983",
   "title": "Sharp Edges",
   "emoji": "#️⃣",
   "lines": [

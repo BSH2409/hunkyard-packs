@@ -16,6 +16,3 @@ languages: python
   prefer: values[start + 1 : stop]
   avoid: values[start + 1:stop]
 - [separate-python-adjacent-strings] Put each fragment on its own line inside parentheses when wrapping long text with adjacent Python string literals.
-- [space-python-key-values] Leave one space after the colon, before the value, in a single-line Python key-value pair.
-  prefer: {"width": 2}
-  avoid: {"width":  2}

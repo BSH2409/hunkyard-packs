@@ -13,4 +13,3 @@ paths: db/migrate/*.rb, db/migrate/**/*.rb
 - [avoid-live-model-in-migration] Use SQL or a migration-local model instead of the application model when a migration changes existing rows.
 - [make-change-reversible] Write `up` and `down`, or a `reversible` block, for a migration operation that Rails cannot reverse in `change`.
 - [one-table-per-migration] Create each new table in its own migration, together with its indexes and constraints.
-- [timestamp-new-tables] Give each new application table `t.timestamps`.

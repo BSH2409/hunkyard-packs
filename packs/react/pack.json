@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "name": "react",
-  "version": "0.2.0",
+  "version": "1.0.0",
   "author": "hunkyard",
-  "created_at": "2026-12-23T06:29:53Z",
-  "digest": "f01d16213ae8546ca50c31ac31f2f2c7fdae4476a3857b46c0c0e7698e699bb2",
+  "created_at": "2026-12-23T06:41:56Z",
+  "digest": "efe02624d3ccf644c760ebdbc0db31dd7361400eb1f191d77980400aa5e3daaf",
   "title": "Reconciler",
   "emoji": "⚛️",
   "lines": [

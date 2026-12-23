@@ -11,8 +11,3 @@ languages: go
 - [keep-go-else-attached] Put `else` on the same line as the preceding closing brace in a Go if statement with an else branch.
 - [trail-go-binary-operators] Leave the operator at the end of the preceding line when breaking a Go binary expression across lines.
 - [group-go-multiline-results] Put each result on its own line when a Go signature wraps its result list.
-- [align-go-grouped-values] Use gofmt's alignment for initializer columns in a parenthesized Go declaration group.
-- [align-go-local-assignments] Put one space on either side of `:=` in Go, without padding it into columns.
-  prefer: limit := 5
-  avoid: limit   := 5
-- [attach-go-control-braces] Keep the opening brace on the final line of the header in Go control statements with braced bodies.

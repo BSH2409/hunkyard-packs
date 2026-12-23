@@ -15,6 +15,3 @@ languages: typescript, javascript
   avoid: <Panel onClose={close} key={id} title={title} />
 - [separate-listener-registrations] Put a blank line between consecutive listener registrations that have multiline inline handlers.
 - [group-prettier-constant-declarations] Declare related constants on consecutive lines, without padding their values into columns, in files formatted with Prettier.
-- [group-js-import-bindings] Import several names from one module in one declaration.
-  prefer: import { left, right } from './bounds.js';
-  avoid: import { left } from './bounds.js'; import { right } from './bounds.js';

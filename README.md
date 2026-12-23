@@ -16,45 +16,45 @@ keys and kits. Update with `hunkyard update`, or from 1.x with the installer.
 | --- | --- | --- | --- |
 | `accessibility` | ♿ Accessibility | 13 | prompt |
 | `angular` | 🅰️ Change Detector | 18 | edit, prompt |
-| `architecture` | 🏛️ Blueprint | 33 | prompt |
+| `architecture` | 🏛️ Blueprint | 32 | prompt |
 | `arkts` | 🌸 Harmony | 8 | edit |
 | `comments` | 🤫 Quiet Code | 25 | core, edit, prompt |
 | `conduct` | 🦺 Seatbelt | 21 | core, edit, prompt |
 | `cpp` | ➕ RAII | 9 | edit |
-| `csharp` | #️⃣ Sharp Edges | 9 | edit |
+| `csharp` | #️⃣ Sharp Edges | 8 | edit |
 | `dart` | 🎯 Hot Reload | 18 | edit, prompt |
 | `database` | 🗄️ Vault | 34 | prompt |
 | `delivery` | 🚚 Delivery | 12 | prompt |
 | `design-review` | 📐 Design Review | 11 | prompt |
-| `errors` | 🧨 Tripwire | 18 | prompt |
-| `fsharp` | 🟦 Pipeline | 9 | edit |
-| `go` | 🐹 Gopher | 37 | edit |
+| `errors` | 🧨 Tripwire | 17 | prompt |
+| `fsharp` | 🟦 Pipeline | 8 | edit |
+| `go` | 🐹 Gopher | 33 | edit |
 | `investigation` | 🔎 Sherlock | 23 | prompt |
 | `issue-management` | 📋 Issue Management | 9 | prompt |
 | `java` | ☕ Bytecode | 11 | edit |
 | `jobs` | 🌙 Night Shift | 24 | prompt |
-| `kotlin` | 🟪 Null Safe | 15 | edit, prompt |
+| `kotlin` | 🟪 Null Safe | 13 | edit, prompt |
 | `maintenance` | 🧰 Maintenance | 10 | prompt |
 | `naming` | 🏷️ Namesmith | 23 | edit |
 | `perl` | 🐪 Camel | 8 | edit |
 | `php` | 🐘 Elephant | 9 | edit |
 | `planning` | 🧭 Planning | 12 | prompt |
-| `python` | 🐍 Pythonista | 22 | edit, prompt |
-| `rails` | 🛤️ Railway | 35 | edit |
-| `react` | ⚛️ Reconciler | 27 | edit, prompt |
+| `python` | 🐍 Pythonista | 21 | edit, prompt |
+| `rails` | 🛤️ Railway | 34 | edit |
+| `react` | ⚛️ Reconciler | 24 | edit, prompt |
 | `react-native` | 📱 Native Bridge | 19 | edit, prompt |
 | `reliability` | 🛟 Reliability | 12 | prompt |
 | `reviews` | 🔍 Nitpicker | 25 | core, prompt |
 | `ruby` | 💎 Rubyist | 25 | edit |
-| `rust` | 🦀 Borrow Checker | 14 | edit |
+| `rust` | 🦀 Borrow Checker | 13 | edit |
 | `scaling` | 📈 Headroom | 20 | prompt |
 | `security` | 🔒 Paranoid | 217 | core, edit, prompt |
 | `swift` | 🐦 Swiftly | 10 | edit |
 | `teamwork` | 🤝 Teamwork | 12 | prompt |
-| `testing` | 🧪 Lab Rat | 28 | edit, prompt |
-| `tidy` | 📐 OCD | 153 | core, edit |
+| `testing` | 🧪 Lab Rat | 27 | edit, prompt |
+| `tidy` | 📐 OCD | 116 | core, edit |
 | `typescript` | 🔷 Strict Mode | 16 | edit |
-| `vue` | 💚 Reactive | 30 | edit, prompt |
+| `vue` | 💚 Reactive | 28 | edit, prompt |
 | `web` | 🌐 First Paint | 12 | edit |
 
 `tidy` covers layout only, with a language-neutral part and parts for Ruby,
