@@ -2,7 +2,7 @@
 
 A pack rule is an instruction a coding agent reads in the middle of its work.
 This guide is the convention every rule in this repository follows, and the
-published research that informed it. The README and the pack-writer skill
+research and tests that informed it. The README and the pack-writer skill
 link here instead of restating it.
 
 ## The convention
@@ -13,33 +13,53 @@ link here instead of restating it.
 2. **Action first, condition after it.** Write `<Verb> … when <situation>`, not
    `When <situation>, <verb> …`. A rule with no condition applies wherever its
    file or pack applies.
-3. **Say what to do.** A prohibition names its replacement: `Use X instead of
+3. **Name a thing before pointing at it.** The reader has not reached the
+   condition yet, so `that key` or `the entity` ahead of it points at nothing.
+   Put the situation into the object instead: `Answer a reused idempotency key
+   whose payload differs with a conflict error`, not `Reject reuse of that key
+   with a different payload when a write API accepts an idempotency key`.
+4. **Say what to do.** A prohibition names its replacement: `Use X instead of
    Y`, not `Don't use Y`.
-4. **Specific enough to check.** Name the construct, command, file kind or
+5. **Specific enough to check.** Name the construct, command, file kind or
    value, so a reviewer can check the rule in a diff, a test run or the
-   commands that were run.
-5. **Plain weight.** No `always`, `never`, `must`, `important` or capitals for
+   commands that were run. A threshold is one the reader can decide from the
+   code: `when it does not fit on one line`, not `when it is large`.
+6. **Say where it stops.** Agents apply a rule as written, to old code as well
+   as new. Write `new` when existing code should stay as it is, give the version
+   an API needs, and name the common case the rule would break: `… unless a
+   framework fixes the signature`.
+7. **An action the reader can take.** A rule that asks for a check the agent may
+   be unable to run says what to do instead: `… or report it as untested`.
+8. **Plain weight.** No `always`, `never`, `must`, `important` or capitals for
    emphasis; no hedges such as `try to` or `where possible`. When an exception
    is the point, name it: `… unless <case>`.
-6. **A reason only when it changes behaviour.** Add `so that …` when the rule
-   would otherwise be misapplied or applied too widely.
-7. **The domain's own words**, one term per thing across the pack.
+9. **A reason only when it changes behaviour.** Add `so that …` or `because …`
+   when the rule would otherwise be misapplied or applied too widely.
+10. **The domain's own words**, one term per thing across the pack.
 
 An example belongs only to a rule whose pattern is easier to show than to say:
 naming, layout, phrasing, a code shape. It is a `prefer` and `avoid` pair, each
 side one line of at most 160 characters showing the same thing done both ways.
+The two sides differ only in the rule's point, and the `prefer` side is correct
+and safe when copied as it stands, because agents do copy it. Use code on both
+sides rather than a description of code.
 Hunkyard's privacy filter checks each side, and a rule whose example it rejects
 is skipped, so keep URLs, credentials, private names and paths out of
 examples.
 
 ## A pack file
 
-- Keep a reference file to about 12 rules, the most important first. Author
-  order is where delivery starts: grading and specificity can change it later.
+- Keep a reference file to about 12 rules, the most important first: those an
+  agent breaks without being told. Author order is where delivery starts:
+  grading and specificity can change it later.
 - Leave out anything a capable agent never gets wrong, and anything a linter or
   formatter already enforces.
 - Scope a file to where it applies, with its languages and paths, so its rules
-  arrive with the edits they are about rather than with every prompt.
+  arrive with the edits they are about rather than with every prompt. A rule
+  about configuration belongs in a file scoped to the configuration, not to the
+  language of the code around it.
+- Put everything the agent needs in the rules. `SKILL.md` describes the pack to
+  people; the agent never receives it.
 
 ## The research behind it
 
@@ -93,6 +113,33 @@ the evaluated instructions were followed in none of the applicable commits
 examined
 ([Do They Do as They Are Told?](https://arxiv.org/abs/2611.13709)). A rule
 that matters for safety belongs in a check or a hook as well as in a pack.
+
+## What testing these packs showed
+
+In December 2026 the packs were tested on Claude Sonnet 5.6, Claude Opus 5.6
+and GPT-6.2 Sol in Codex, all at medium effort. The runs were single answers
+without tools, mostly one per task and model, graded by Sonnet, so small
+differences are noise.
+
+- **Agents follow the rules they are given.** Over 101 tasks, work followed
+  about 84% of the applicable rules with no rules in context and about 98% with
+  them. Codex completed about 85 of the 101 tasks in the first two arms.
+- **Clause order matters little.** The older condition-first wording reached
+  98.1% against 98.6% for action first.
+- **Most rules describe what agents already do.** No model broke 732 of the 978
+  rules that came up when it had not seen them. One task per rule is weak
+  evidence for removing a rule, and good evidence for not putting it first.
+- **Rules without a limit cause unrequested changes.** On ten one-line fixes in
+  existing files, changes nobody asked for, comment edits aside, rose from 0.02
+  to 0.62 per fix with the packs loaded. After the first round of rewording the
+  figure was 0.15.
+- **Rules that ask for an impossible check stay broken.** Most rules broken by
+  all three models while in context asked for a browser, a screen reader or a
+  test run the agent did not have.
+- **Readers stumble on forward references.** Asked to flag problems, Sonnet and
+  Opus agreed on 42 unclear rules before the rewording and 10 after its first
+  round. A second round was checked on Sonnet and Opus with the small fixes and
+  the reader test only.
 
 ## Checking a rule
 
